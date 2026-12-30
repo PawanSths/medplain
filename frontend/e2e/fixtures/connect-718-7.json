@@ -1,0 +1,93 @@
+{
+    "feed": {
+        "base": "https://medlineplus.gov/",
+        "lang": "en",
+        "xsi": "http://www.w3.org/2001/XMLSchema-instance",
+        "title": {
+            "type": "text",
+            "_value": "MedlinePlus Connect"
+        },
+        "updated": {
+            "_value": "2026-12-25T05:50:16Z"
+        },
+        "id": {
+            "_value": ""
+        },
+        "author": {
+            "name": {
+                "_value": "U.S. National Library of Medicine"
+            },
+            "uri": {
+                "_value": "https://www.nlm.nih.gov"
+            }
+        },
+        "subtitle": {
+            "type": "text",
+            "_value": "MedlinePlus Connect results for LOINC 718-7"
+        },
+        "category": [
+            {
+                "scheme": "mainSearchCriteria.v.c",
+                "term": "718-7"
+            },
+            {
+                "scheme": "mainSearchCriteria.v.cs",
+                "term": "LOINC"
+            },
+            {
+                "scheme": "mainSearchCriteria.v.dn",
+                "term": ""
+            },
+            {
+                "scheme": "informationRecipient",
+                "term": "PAT"
+            }
+        ],
+        "entry": [
+            {
+                "title": {
+                    "_value": "Blood Count Tests",
+                    "type": "text"
+                },
+                "link": [
+                    {
+                        "href": "https://medlineplus.gov/bloodcounttests.html?utm_source=mplusconnect&utm_medium=service",
+                        "rel": "alternate"
+                    }
+                ],
+                "id": {
+                    "_value": "tag: medlineplus.gov, 2026-25-12:/bloodcounttests.html?utm_source=mplusconnect&utm_medium=application"
+                },
+                "summary": {
+                    "type": "html",
+                    "_value": "<p>Your <a href=\"https://medlineplus.gov/blood.html?utm_source=mplusconnect\">blood</a> contains red blood cells (RBC), white blood cells (WBC), and platelets. Blood count tests measure the number and types of cells in your blood. This helps doctors check on your overall health. The tests can also help to diagnose diseases and conditions such as <a href=\"https://medlineplus.gov/anemia.html?utm_source=mplusconnect\">anemia</a>, infections, clotting problems, blood cancers, and <a href=\"https://medlineplus.gov/immunesystemanddisorders.html?utm_source=mplusconnect\">immune system disorders</a>.</p>\n\n<p>Specific types include tests for:</p><ul>\n<li>RBC - the numbers, size, and types of RBCs in the blood</li>\n<li>WBC - the numbers and types of WBCs in the blood</li>\n<li>Platelets - the numbers and size of the platelets</li>\n<li>Hemoglobin - an iron-rich protein in red blood cells that carries oxygen</li>\n<li>Hematocrit - how much space red blood cells take up in your blood</li>\n<li>Reticulocyte count - how many young red blood cells are in your blood</li>\n<li>Mean corpuscular volume (MCV) - the average size of your red blood cells</li>\n</ul>\n\n<p>The complete blood count (CBC) includes most or all of these. The CBC is one of the most common blood tests.</p>\n\n<p class=\"NLMattribution\">  NIH: National Heart, Lung, and Blood Institute</p>"
+                },
+                "updated": {
+                    "_value": "2026-12-25T05:50:16Z"
+                }
+            },
+            {
+                "title": {
+                    "_value": "Hemoglobin Test",
+                    "type": "text"
+                },
+                "link": [
+                    {
+                        "href": "https://medlineplus.gov/lab-tests/hemoglobin-test?utm_source=mplusconnect&utm_medium=service",
+                        "rel": "alternate"
+                    }
+                ],
+                "id": {
+                    "_value": "tag: medlineplus.gov, 2026-25-12:/lab-tests/hemoglobin-test"
+                },
+                "summary": {
+                    "type": "html",
+                    "_value": "<h2>What is a Hemoglobin Test?</h2>\n<p>A hemoglobin test measures the levels of hemoglobin in your blood. Hemoglobin is an iron-rich protein in your red blood cells. It carries oxygen from your lungs to the rest of your body. Your cells need oxygen to grow, reproduce, and make energy for you to function. Your hemoglobin levels provide information about the health of your red blood cells. If your hemoglobin levels are abnormal, it may be a sign that you have a <a data-tid=\"3646\" href=\"https://medlineplus.gov/blooddisorders.html?utm_source=mplusconnect\">blood disorder</a>.</p>\n<p>Other names: Hb, Hgb, H&amp;H</p><h2>What is it used for?</h2>\n<p>A hemoglobin test is a blood test often used to check for <a data-tid=\"139\" href=\"https://medlineplus.gov/anemia.html?utm_source=mplusconnect\">anemia</a>, a condition in which your body does not make enough healthy red blood cells. If you have anemia, the cells in your body don't get all the oxygen they need. Hemoglobin levels are usually measured as part of a <a data-pid=\"728\" href=\"https://medlineplus.gov/lab-tests/complete-blood-count-cbc/?utm_source=mplusconnect\">complete blood count (CBC)</a>. A CBC is a group of tests that measure the number and type of cells in your blood.</p>\n<p>A hemoglobin test is not the same as a <a data-pid=\"822\" href=\"https://medlineplus.gov/lab-tests/hemoglobin-a1c-hba1c-test/?utm_source=mplusconnect\">hemoglobin A1C test</a>. The A1C test is used to check your average <a data-tid=\"6121\" href=\"https://medlineplus.gov/bloodglucose.html?utm_source=mplusconnect\">blood glucose</a>\u00a0(blood sugar).</p><h2>Why do I need a hemoglobin test?</h2>\n<p>Your health care provider may order the test as part of a <a data-tid=\"4751\" href=\"https://medlineplus.gov/healthcheckup.html?utm_source=mplusconnect\">routine exam</a>, or if you have:</p>\n<ul>\n<li>Symptoms of anemia, which include weakness, <a data-tid=\"216\" href=\"https://medlineplus.gov/dizzinessandvertigo.html?utm_source=mplusconnect\">dizziness</a>, and cold hands and feet</li>\n<li>A family history of <a data-tid=\"4239\" href=\"https://medlineplus.gov/thalassemia.html?utm_source=mplusconnect\">thalassemia</a>, <a data-tid=\"402\" href=\"https://medlineplus.gov/sicklecelldisease.html?utm_source=mplusconnect\">sickle cell anemia</a>, or other inherited blood disorder</li>\n<li>A diet low in <a data-tid=\"5542\" href=\"https://medlineplus.gov/iron.html?utm_source=mplusconnect\">iron</a> and other <a data-tid=\"4298\" href=\"https://medlineplus.gov/minerals.html?utm_source=mplusconnect\">minerals</a></li>\n<li>A long-term infection</li>\n<li>Excessive <a data-tid=\"6039\" href=\"https://medlineplus.gov/bleeding.html?utm_source=mplusconnect\">blood loss</a> from an injury or surgical procedure</li>\n</ul>\n<p>You may also need this test to monitor the treatment of anemia or the other health conditions that could affect your hemoglobin level.</p><h2>What happens during a hemoglobin test?</h2>\n<p>A health care professional will take a blood sample from a vein in your arm, using a small needle. After the needle is inserted, a small amount of blood will be collected into a test tube or vial. You may feel a little sting when the needle goes in or out. This usually takes less than five minutes.</p><h2>Will I need to do anything to prepare for the test?</h2>\n<p>You don't need any special preparation for a hemoglobin test. If your provider has ordered other blood tests, you may need to <a data-pid=\"858\" href=\"https://medlineplus.gov/lab-tests/fasting-for-a-blood-test/?utm_source=mplusconnect\">fast</a>\u00a0(not eat or drink) for several hours before the test. Your provider will let you know if there are any special instructions.</p><h2>Are there any risks to the test?</h2>\n<p>There is very little risk to having a blood test. You may have slight pain or bruising at the spot where the needle was put in, but most symptoms go away quickly.</p><h2>What do the results mean?</h2>\n<p>Your results will compare your hemoglobin level to the normal range, which may be called the reference range. This range may vary, based on the laboratory used and your age, race, and sex. The test can't tell you what's causing an abnormal level. But knowing how high or low your hemoglobin level is can help your provider determine how severe your condition may be.</p>\n<p>Your hemoglobin levels may not be in the reference range for many reasons.</p>\n<p><strong>Low hemoglobin levels</strong> may be a sign of:</p>\n<ul>\n<li>Different types of anemia</li>\n<li>Thalassemia</li>\n<li>Iron deficiency</li>\n<li><a data-tid=\"310\" href=\"https://medlineplus.gov/liverdiseases.html?utm_source=mplusconnect\">Liver disease</a></li>\n<li><a data-tid=\"25\" href=\"https://medlineplus.gov/cancer.html?utm_source=mplusconnect\">Cancer</a> and other diseases</li>\n<li>Blood loss from injury, a <a data-tid=\"325\" href=\"https://medlineplus.gov/menstruation.html?utm_source=mplusconnect\">heavy menstrual period</a>, or other problems</li>\n<li>Lack of certain nutrients, such as iron or <a data-tid=\"5376\" href=\"https://medlineplus.gov/bvitamins.html?utm_source=mplusconnect\">vitamin B-12</a></li>\n</ul>\n<p><strong>High hemoglobin levels</strong> may be a sign of:</p>\n<ul>\n<li><a data-tid=\"484\" href=\"https://medlineplus.gov/lungdiseases.html?utm_source=mplusconnect\">Lung disease</a></li>\n<li><a data-tid=\"277\" href=\"https://medlineplus.gov/heartdiseases.html?utm_source=mplusconnect\">Heart disease</a></li>\n<li>Polycythemia vera, a disease which causes your bone marrow to make too many red blood cells</li>\n<li><a data-tid=\"2784\" href=\"https://medlineplus.gov/sleepapnea.html?utm_source=mplusconnect\">Sleep apnea</a>, a disorder that causes you to repeatedly stop breathing during sleep</li>\n</ul>\n<p> </p>\n<p>If any of your levels are abnormal, it doesn't always mean you have a medical condition that needs treatment. Living at a higher altitude can also cause a high hemoglobin level. Other factors that can affect your results can include:</p>\n<ul>\n<li>Diet</li>\n<li>Activity level</li>\n<li>Certain medicines</li>\n<li><a data-tid=\"6051\" href=\"https://medlineplus.gov/dehydration.html?utm_source=mplusconnect\">Dehydration</a></li>\n<li><a data-tid=\"108\" href=\"https://medlineplus.gov/smoking.html?utm_source=mplusconnect\">Smoking</a></li>\n<li>Certain <a data-tid=\"33\" href=\"https://medlineplus.gov/geneticdisorders.html?utm_source=mplusconnect\">genetic conditions</a></li>\n</ul>\n<p>Talk with your provider if you have questions about your results. To understand your hemoglobin results, your provider will also consider your symptoms, medical history, and the results of other blood tests.</p>\n<p>Learn more about <a data-pid=\"806\" href=\"https://medlineplus.gov/lab-tests/how-to-understand-your-lab-results/?utm_source=mplusconnect\">laboratory tests, reference ranges, and understanding results</a>.</p><h2>Is there anything else I need to know about a hemoglobin test?</h2>\n<p>Some forms of anemia are mild, while other types of anemia can be serious and even life threatening if not treated. If you are diagnosed with anemia, talk to your provider about the best treatment plan for you.</p><h2>References</h2>\n<ol>\n<li>Cleveland Clinic: Health Library: Diagnostics &amp; Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2024. Blood Tests; [reviewed 2022 Dec 06; cited 2024 Jul 24]; [about 16 screens]. Available from: <a href=\"https://my.clevelandclinic.org/health/diagnostics/24508-blood-tests?utm_source=mplusconnect\" target=\"bibliowin\">https://my.clevelandclinic.org/health/diagnostics/24508-blood-tests</a></li>\n<li>Cleveland Clinic: Health Library: Diagnostics &amp; Testing [Internet]. Cleveland (OH): Cleveland Clinic; c2024. Hemoglobin Test; [reviewed 2022 Jul 18; cited 2024 Jul 24]; [about 6 screens]. Available from: <a href=\"https://my.clevelandclinic.org/health/diagnostics/17790-hemoglobin-test?utm_source=mplusconnect\" target=\"bibliowin\">https://my.clevelandclinic.org/health/diagnostics/17790-hemoglobin-test</a></li>\n<li>Cleveland Clinic: Health Library: Symptoms [Internet]. Cleveland (OH): Cleveland Clinic; c2024. High Hemoglobin; [reviewed 2022 Jun 20; cited 2024 Jul 24]; [about 7 screens]. Available from: <a href=\"https://my.clevelandclinic.org/health/symptoms/17789-high-hemoglobin-count?utm_source=mplusconnect\" target=\"bibliowin\">https://my.clevelandclinic.org/health/symptoms/17789-high-hemoglobin-count</a></li>\n<li>Cleveland Clinic: Health Library: Symptoms [Internet]. Cleveland (OH): Cleveland Clinic; c2024. Low Hemoglobin; [reviewed 2022 May 04; cited 2024 Jul 24]; [about 7 screens]. Available from: <a href=\"https://my.clevelandclinic.org/health/symptoms/17705-low-hemoglobin?utm_source=mplusconnect\" target=\"bibliowin\">https://my.clevelandclinic.org/health/symptoms/17705-low-hemoglobin</a></li>\n<li>Familydoctor.org [Internet]. Leawood (KS): American Academy of Family Physicians; c2024; Anemia; [updated 2023 Sep; cited 2024 Jul 24]; [about 7 screens]. Available from: <a href=\"https://familydoctor.org/condition/anemia/?utm_source=mplusconnect\" target=\"bibliowin\">https://familydoctor.org/condition/anemia/</a></li>\n<li>Freeman AM, Rai M, Morando DW. Anemia Screening. [Updated 2023 Jul 25; cited 2024 Jul 24]; [about 7 screens]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2024 Jan-. Available from: <a href=\"https://www.ncbi.nlm.nih.gov/books/NBK499905/?utm_source=mplusconnect\" target=\"bibliowin\">https://www.ncbi.nlm.nih.gov/books/NBK499905/</a></li>\n<li>Mayo Clinic [Internet]. Mayo Foundation for Medical Education and Research; c1998-2024. Hemoglobin Test; [cited 2024 Jul 24]; [about 5 screens]. Available from: <a href=\"https://www.mayoclinic.org/tests-procedures/hemoglobin-test/about/pac-20385075?utm_source=mplusconnect\" target=\"bibliowin\">https://www.mayoclinic.org/tests-procedures/hemoglobin-test/about/pac-20385075</a></li>\n<li>National Center for Advancing Translational Sciences/Genetic and Rare Diseases Information Center [Internet]. Gaithersburg (MD): U.S. Department of Health and Human Services; Polycythemia Vera; [2022 Jun; cited 2024 Jul 24]; [about 5 screens]. Available from: <a href=\"https://rarediseases.info.nih.gov/diseases/7422/polycythemia-vera?utm_source=mplusconnect\" target=\"bibliowin\">https://rarediseases.info.nih.gov/diseases/7422/polycythemia-vera</a></li>\n<li>National Heart, Lung, and Blood Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Anemia; [updated 2022 Mar 24; cited 2024 Jul 24]; [about 2 screens]. Available from: <a href=\"https://www.nhlbi.nih.gov/health/anemia?utm_source=mplusconnect\" target=\"bibliowin\">https://www.nhlbi.nih.gov/health/anemia</a></li>\n<li>National Heart, Lung, and Blood Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Anemia: Diagnosis; [updated 2022 Mar 24; cited 2024 Jul 24]; [about 3 screens]. Available from: <a href=\"https://www.nhlbi.nih.gov/health/anemia/diagnosis?utm_source=mplusconnect\" target=\"bibliowin\">https://www.nhlbi.nih.gov/health/anemia/diagnosis</a> </li>\n<li>National Heart, Lung, and Blood Institute [Internet]. Bethesda (MD): U.S. Department of Health and Human Services; Anemia: Iron-Deficiency Anemia; [updated 2022 Mar 24; cited 2024 Jul 24]; [about 7 screens]. Available from: <a href=\"https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia?utm_source=mplusconnect\" target=\"bibliowin\">https://www.nhlbi.nih.gov/health/anemia/iron-deficiency-anemia</a></li>\n<li>Nemours KidsHealth [Internet]. Jacksonville (FL): The Nemours Foundation; c1995-2024. Blood Test: Hemoglobin [reviewed 2023 Aug; cited 2024 Jul 24]; [about 2 screens]. Available from: <a href=\"https://kidshealth.org/en/parents/blood-test-hemoglobin.html?utm_source=mplusconnect\" target=\"bibliowin\">https://kidshealth.org/en/parents/blood-test-hemoglobin.html</a></li>\n<li>Nemours KidsHealth [Internet]. Jacksonville (FL): The Nemours Foundation; c1995-2024. Getting a Blood Test; [reviewed 2021 Sep; cited 2024 Jul 24]; [about 4 screens]. Available from: <a href=\"https://kidshealth.org/en/parents/blood-tests.html?utm_source=mplusconnect\" target=\"bibliowin\">https://kidshealth.org/en/parents/blood-tests.html</a></li>\n<li>Testing.com [Internet]. Seattle (WA): OneCare Media; c2024. Hemoglobin Blood Test; [modified 2021 Nov 9; cited 2024 Jul 24]; [about 9 screens]. Available from: <a href=\"https://www.testing.com/tests/hemoglobin/?utm_source=mplusconnect\" target=\"bibliowin\">https://www.testing.com/tests/hemoglobin/</a></li>\n</ol>"
+                },
+                "updated": {
+                    "_value": "2026-12-25T05:50:16Z"
+                }
+            }
+        ]
+    }
+}

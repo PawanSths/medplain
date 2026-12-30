@@ -1,0 +1,16 @@
+.env
+/data/
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+frontend/dist/
+frontend/test-results/
+frontend/test-results-server/
+frontend/playwright-report/
+*.tsbuildinfo
+*.log
+/research/results/

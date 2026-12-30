@@ -1,0 +1,2993 @@
+{
+ "dataset_version": "1.0",
+ "seed": 2026,
+ "notice": "SYNTHETIC TEST DOCUMENT — NOT A REAL MEDICAL REPORT.",
+ "documents": [
+  {
+   "file": "cbc_digital_l1.pdf",
+   "layout": 1,
+   "medium": "digital_pdf",
+   "special": "",
+   "synthetic": true,
+   "panel": "cbc",
+   "title": "COMPLETE BLOOD COUNT",
+   "laboratory": "Fictional Hills Hospital Laboratory",
+   "patient": {
+    "name": "Ines Testperson",
+    "id": "SYN-39266",
+    "age": 77,
+    "sex": "M",
+    "phone": "555-0183-9975"
+   },
+   "collected_printed": "2026-06-16",
+   "reported_printed": "2026-06-16",
+   "collected_iso": "2026-06-16",
+   "results": [
+    {
+     "test_id": "hemoglobin",
+     "name": "Haemoglobin (Hb)",
+     "value": "17.6",
+     "unit": "g/dL",
+     "range": "12.0 - 16.0",
+     "flag": "H"
+    },
+    {
+     "test_id": "rbc",
+     "name": "Red Blood Cells",
+     "value": "5.08",
+     "unit": "x10^6/uL",
+     "range": "4.00 - 5.50",
+     "flag": ""
+    },
+    {
+     "test_id": "wbc",
+     "name": "Total Leucocyte Count",
+     "value": "4.7",
+     "unit": "x10^3/uL",
+     "range": "4.0 - 11.0",
+     "flag": ""
+    },
+    {
+     "test_id": "platelets",
+     "name": "Platelets",
+     "value": "232",
+     "unit": "x10^3/uL",
+     "range": "150 - 400",
+     "flag": ""
+    },
+    {
+     "test_id": "hematocrit",
+     "name": "PCV",
+     "value": "37.1",
+     "unit": "%",
+     "range": "36.0 - 46.0",
+     "flag": ""
+    },
+    {
+     "test_id": "mcv",
+     "name": "Mean Corpuscular Volume",
+     "value": "105.7",
+     "unit": "fL",
+     "range": "80.0 - 100.0",
+     "flag": "H"
+    },
+    {
+     "test_id": "mch",
+     "name": "MCH",
+     "value": "29.5",
+     "unit": "pg",
+     "range": "27.0 - 33.0",
+     "flag": ""
+    },
+    {
+     "test_id": "mchc",
+     "name": "MCHC",
+     "value": "35.6",
+     "unit": "g/dL",
+     "range": "32.0 - 36.0",
+     "flag": ""
+    },
+    {
+     "test_id": "neutrophils",
+     "name": "Neutrophils",
+     "value": "54",
+     "unit": "%",
+     "range": "40 - 75",
+     "flag": ""
+    },
+    {
+     "test_id": "lymphocytes",
+     "name": "Lymphocytes",
+     "value": "16",
+     "unit": "%",
+     "range": "20 - 45",
+     "flag": "L"
+    },
+    {
+     "test_id": "monocytes",
+     "name": "Monocytes",
+     "value": "2",
+     "unit": "%",
+     "range": "2 - 10",
+     "flag": ""
+    },
+    {
+     "test_id": "eosinophils",
+     "name": "Eosinophils",
+     "value": "3",
+     "unit": "%",
+     "range": "1 - 6",
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "file": "cbc_digital_l2.pdf",
+   "layout": 2,
+   "medium": "digital_pdf",
+   "special": "",
+   "synthetic": true,
+   "panel": "cbc",
+   "title": "COMPLETE BLOOD COUNT",
+   "laboratory": "Fictional Hills Hospital Laboratory",
+   "patient": {
+    "name": "Jonas Fictional",
+    "id": "SYN-13242",
+    "age": 74,
+    "sex": "M",
+    "phone": "555-0156-8554"
+   },
+   "collected_printed": "17/11/2026",
+   "reported_printed": "17/11/2026",
+   "collected_iso": "2026-11-17",
+   "results": [
+    {
+     "test_id": "hemoglobin",
+     "name": "Hb",
+     "value": "13.7",
+     "unit": "g/dL",
+     "range": "12.0 - 16.0",
+     "flag": ""
+    },
+    {
+     "test_id": "rbc",
+     "name": "Total RBC Count",
+     "value": "4.75",
+     "unit": "x10^6/uL",
+     "range": "4.00 - 5.50",
+     "flag": ""
+    },
+    {
+     "test_id": "wbc",
+     "name": "White Blood Cells",
+     "value": "7.5",
+     "unit": "x10^3/uL",
+     "range": "4.0 - 11.0",
+     "flag": ""
+    },
+    {
+     "test_id": "platelets",
+     "name": "PLT",
+     "value": "118",
+     "unit": "x10^3/uL",
+     "range": "150 - 400",
+     "flag": "L"
+    },
+    {
+     "test_id": "hematocrit",
+     "name": "Hematocrit (HCT)",
+     "value": "44.3",
+     "unit": "%",
+     "range": "36.0 - 46.0",
+     "flag": ""
+    },
+    {
+     "test_id": "mcv",
+     "name": "MCV",
+     "value": "88.7",
+     "unit": "fL",
+     "range": "80.0 - 100.0",
+     "flag": ""
+    },
+    {
+     "test_id": "mch",
+     "name": "Mean Cell Hemoglobin",
+     "value": "34.7",
+     "unit": "pg",
+     "range": "27.0 - 33.0",
+     "flag": "H"
+    },
+    {
+     "test_id": "mchc",
+     "name": "MCHC",
+     "value": "32.5",
+     "unit": "g/dL",
+     "range": "32.0 - 36.0",
+     "flag": ""
+    },
+    {
+     "test_id": "neutrophils",
+     "name": "Polymorphs",
+     "value": "47",
+     "unit": "%",
+     "range": "40 - 75",
+     "flag": ""
+    },
+    {
+     "test_id": "lymphocytes",
+     "name": "Lymphocytes",
+     "value": "37",
+     "unit": "%",
+     "range": "20 - 45",
+     "flag": ""
+    },
+    {
+     "test_id": "monocytes",
+     "name": "Monocytes",
+     "value": "11",
+     "unit": "%",
+     "range": "2 - 10",
+     "flag": "H"
+    },
+    {
+     "test_id": "eosinophils",
+     "name": "Eosinophils",
+     "value": "1",
+     "unit": "%",
+     "range": "1 - 6",
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "file": "cbc_digital_l3.pdf",
+   "layout": 3,
+   "medium": "digital_pdf",
+   "special": "",
+   "synthetic": true,
+   "panel": "cbc",
+   "title": "COMPLETE BLOOD COUNT",
+   "laboratory": "Imaginary Valley Diagnostics Laboratory",
+   "patient": {
+    "name": "Hugo Mockwell",
+    "id": "SYN-81517",
+    "age": 36,
+    "sex": "M",
+    "phone": "555-0195-6040"
+   },
+   "collected_printed": "28 Apr 2026",
+   "reported_printed": "28 Apr 2026",
+   "collected_iso": "2026-04-28",
+   "results": [
+    {
+     "test_id": "hemoglobin",
+     "name": "Hemoglobin",
+     "value": "14.5",
+     "unit": "g/dL",
+     "range": "12.0 - 16.0",
+     "flag": ""
+    },
+    {
+     "test_id": "rbc",
+     "name": "RBC Count",
+     "value": "2.97",
+     "unit": "x10^6/uL",
+     "range": "4.00 - 5.50",
+     "flag": "L"
+    },
+    {
+     "test_id": "wbc",
+     "name": "WBC Count",
+     "value": "5.8",
+     "unit": "x10^3/uL",
+     "range": "4.0 - 11.0",
+     "flag": ""
+    },
+    {
+     "test_id": "platelets",
+     "name": "Platelet Count",
+     "value": "421",
+     "unit": "x10^3/uL",
+     "range": "150 - 400",
+     "flag": "H"
+    },
+    {
+     "test_id": "hematocrit",
+     "name": "Hematocrit",
+     "value": "44.1",
+     "unit": "%",
+     "range": "36.0 - 46.0",
+     "flag": ""
+    },
+    {
+     "test_id": "mcv",
+     "name": "MCV",
+     "value": "108.3",
+     "unit": "fL",
+     "range": "80.0 - 100.0",
+     "flag": "H"
+    },
+    {
+     "test_id": "mch",
+     "name": "MCH",
+     "value": "34.4",
+     "unit": "pg",
+     "range": "27.0 - 33.0",
+     "flag": "H"
+    },
+    {
+     "test_id": "mchc",
+     "name": "MCHC",
+     "value": "34.6",
+     "unit": "g/dL",
+     "range": "32.0 - 36.0",
+     "flag": ""
+    },
+    {
+     "test_id": "neutrophils",
+     "name": "Neutrophils",
+     "value": "65",
+     "unit": "%",
+     "range": "40 - 75",
+     "flag": ""
+    },
+    {
+     "test_id": "lymphocytes",
+     "name": "Lymphocytes",
+     "value": "31",
+     "unit": "%",
+     "range": "20 - 45",
+     "flag": ""
+    },
+    {
+     "test_id": "monocytes",
+     "name": "Monocytes",
+     "value": "2",
+     "unit": "%",
+     "range": "2 - 10",
+     "flag": ""
+    },
+    {
+     "test_id": "eosinophils",
+     "name": "Eosinophils",
+     "value": "3",
+     "unit": "%",
+     "range": "1 - 6",
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "file": "cbc_digital_l4.pdf",
+   "layout": 4,
+   "medium": "digital_pdf",
+   "special": "",
+   "synthetic": true,
+   "panel": "cbc",
+   "title": "COMPLETE BLOOD COUNT",
+   "laboratory": "Fictional Hills Hospital Laboratory",
+   "patient": {
+    "name": "Ines Fictional",
+    "id": "SYN-69365",
+    "age": 79,
+    "sex": "F",
+    "phone": "555-0164-8850"
+   },
+   "collected_printed": "2026-08-16",
+   "reported_printed": "2026-08-16",
+   "collected_iso": "2026-08-16",
+   "results": [
+    {
+     "test_id": "hemoglobin",
+     "name": "Haemoglobin (Hb)",
+     "value": "17.4",
+     "unit": "g/dL",
+     "range": "12.0 - 16.0",
+     "flag": "H"
+    },
+    {
+     "test_id": "rbc",
+     "name": "Red Blood Cells",
+     "value": "5.85",
+     "unit": "x10^6/uL",
+     "range": "4.00 - 5.50",
+     "flag": "H"
+    },
+    {
+     "test_id": "wbc",
+     "name": "Total Leucocyte Count",
+     "value": "9.5",
+     "unit": "x10^3/uL",
+     "range": "4.0 - 11.0",
+     "flag": ""
+    },
+    {
+     "test_id": "platelets",
+     "name": "Platelets",
+     "value": "358",
+     "unit": "x10^3/uL",
+     "range": "150 - 400",
+     "flag": ""
+    },
+    {
+     "test_id": "hematocrit",
+     "name": "PCV",
+     "value": "40.6",
+     "unit": "%",
+     "range": "36.0 - 46.0",
+     "flag": ""
+    },
+    {
+     "test_id": "mcv",
+     "name": "Mean Corpuscular Volume",
+     "value": "95.4",
+     "unit": "fL",
+     "range": "80.0 - 100.0",
+     "flag": ""
+    },
+    {
+     "test_id": "mch",
+     "name": "MCH",
+     "value": "23.7",
+     "unit": "pg",
+     "range": "27.0 - 33.0",
+     "flag": "L"
+    },
+    {
+     "test_id": "mchc",
+     "name": "MCHC",
+     "value": "32.5",
+     "unit": "g/dL",
+     "range": "32.0 - 36.0",
+     "flag": ""
+    },
+    {
+     "test_id": "neutrophils",
+     "name": "Neutrophils",
+     "value": "51",
+     "unit": "%",
+     "range": "40 - 75",
+     "flag": ""
+    },
+    {
+     "test_id": "lymphocytes",
+     "name": "Lymphocytes",
+     "value": "17",
+     "unit": "%",
+     "range": "20 - 45",
+     "flag": "L"
+    },
+    {
+     "test_id": "monocytes",
+     "name": "Monocytes",
+     "value": "7",
+     "unit": "%",
+     "range": "2 - 10",
+     "flag": ""
+    },
+    {
+     "test_id": "eosinophils",
+     "name": "Eosinophils",
+     "value": "5",
+     "unit": "%",
+     "range": "1 - 6",
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "file": "glucose_digital_l1.pdf",
+   "layout": 1,
+   "medium": "digital_pdf",
+   "special": "",
+   "synthetic": true,
+   "panel": "glucose",
+   "title": "BLOOD GLUCOSE TESTS",
+   "laboratory": "Fictional Hills Hospital Laboratory",
+   "patient": {
+    "name": "Clara Placeholder",
+    "id": "SYN-39219",
+    "age": 50,
+    "sex": "F",
+    "phone": "555-0186-9269"
+   },
+   "collected_printed": "28/12/2026",
+   "reported_printed": "28/12/2026",
+   "collected_iso": "2026-12-28",
+   "results": [
+    {
+     "test_id": "glucose_fasting",
+     "name": "Blood Sugar (Fasting)",
+     "value": "83",
+     "unit": "mg/dL",
+     "range": "70 - 99",
+     "flag": ""
+    },
+    {
+     "test_id": "glucose_random",
+     "name": "Random Blood Sugar",
+     "value": "85",
+     "unit": "mg/dL",
+     "range": "< 140",
+     "flag": ""
+    },
+    {
+     "test_id": "hba1c",
+     "name": "Hemoglobin A1c",
+     "value": "2.3",
+     "unit": "%",
+     "range": "< 5.7",
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "file": "glucose_digital_l2.pdf",
+   "layout": 2,
+   "medium": "digital_pdf",
+   "special": "",
+   "synthetic": true,
+   "panel": "glucose",
+   "title": "BLOOD GLUCOSE TESTS",
+   "laboratory": "Imaginary Valley Diagnostics Laboratory",
+   "patient": {
+    "name": "Ines Sampleton",
+    "id": "SYN-59283",
+    "age": 20,
+    "sex": "F",
+    "phone": "555-0159-2203"
+   },
+   "collected_printed": "26 Jul 2026",
+   "reported_printed": "26 Jul 2026",
+   "collected_iso": "2026-07-26",
+   "results": [
+    {
+     "test_id": "glucose_fasting",
+     "name": "Fasting Blood Glucose",
+     "value": "81",
+     "unit": "mg/dL",
+     "range": "70 - 99",
+     "flag": ""
+    },
+    {
+     "test_id": "glucose_random",
+     "name": "Random Blood Glucose",
+     "value": "120",
+     "unit": "mg/dL",
+     "range": "< 140",
+     "flag": ""
+    },
+    {
+     "test_id": "hba1c",
+     "name": "HbA1c",
+     "value": "4.3",
+     "unit": "%",
+     "range": "< 5.7",
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "file": "glucose_digital_l3.pdf",
+   "layout": 3,
+   "medium": "digital_pdf",
+   "special": "",
+   "synthetic": true,
+   "panel": "glucose",
+   "title": "BLOOD GLUCOSE TESTS",
+   "laboratory": "Example City Pathology Lab",
+   "patient": {
+    "name": "Hugo Fictional",
+    "id": "SYN-25908",
+    "age": 51,
+    "sex": "M",
+    "phone": "555-0183-3797"
+   },
+   "collected_printed": "2026-11-23",
+   "reported_printed": "2026-11-23",
+   "collected_iso": "2026-11-23",
+   "results": [
+    {
+     "test_id": "glucose_fasting",
+     "name": "Glucose, Fasting",
+     "value": "85",
+     "unit": "mg/dL",
+     "range": "70 - 99",
+     "flag": ""
+    },
+    {
+     "test_id": "glucose_random",
+     "name": "Glucose (Random)",
+     "value": "96",
+     "unit": "mg/dL",
+     "range": "< 140",
+     "flag": ""
+    },
+    {
+     "test_id": "hba1c",
+     "name": "Glycated Hemoglobin (HbA1c)",
+     "value": "4.7",
+     "unit": "%",
+     "range": "< 5.7",
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "file": "glucose_digital_l4.pdf",
+   "layout": 4,
+   "medium": "digital_pdf",
+   "special": "",
+   "synthetic": true,
+   "panel": "glucose",
+   "title": "BLOOD GLUCOSE TESTS",
+   "laboratory": "Example City Pathology Lab",
+   "patient": {
+    "name": "Asha Sampleton",
+    "id": "SYN-94833",
+    "age": 78,
+    "sex": "F",
+    "phone": "555-0115-9925"
+   },
+   "collected_printed": "15/09/2026",
+   "reported_printed": "15/09/2026",
+   "collected_iso": "2026-09-15",
+   "results": [
+    {
+     "test_id": "glucose_fasting",
+     "name": "Blood Sugar (Fasting)",
+     "value": "102",
+     "unit": "mg/dL",
+     "range": "70 - 99",
+     "flag": "H"
+    },
+    {
+     "test_id": "glucose_random",
+     "name": "Random Blood Sugar",
+     "value": "164",
+     "unit": "mg/dL",
+     "range": "< 140",
+     "flag": "H"
+    },
+    {
+     "test_id": "hba1c",
+     "name": "Hemoglobin A1c",
+     "value": "4.7",
+     "unit": "%",
+     "range": "< 5.7",
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "file": "lipid_digital_l1.pdf",
+   "layout": 1,
+   "medium": "digital_pdf",
+   "special": "",
+   "synthetic": true,
+   "panel": "lipid",
+   "title": "LIPID PROFILE",
+   "laboratory": "Fictional Hills Hospital Laboratory",
+   "patient": {
+    "name": "Ines Sampleton",
+    "id": "SYN-77744",
+    "age": 77,
+    "sex": "F",
+    "phone": "555-0130-4047"
+   },
+   "collected_printed": "13 Mar 2026",
+   "reported_printed": "13 Mar 2026",
+   "collected_iso": "2026-03-13",
+   "results": [
+    {
+     "test_id": "cholesterol_total",
+     "name": "Total Cholesterol",
+     "value": "144",
+     "unit": "mg/dL",
+     "range": "< 200",
+     "flag": ""
+    },
+    {
+     "test_id": "hdl",
+     "name": "HDL Cholesterol",
+     "value": "45",
+     "unit": "mg/dL",
+     "range": "> 40",
+     "flag": ""
+    },
+    {
+     "test_id": "ldl",
+     "name": "LDL Cholesterol",
+     "value": "89",
+     "unit": "mg/dL",
+     "range": "< 130",
+     "flag": ""
+    },
+    {
+     "test_id": "triglycerides",
+     "name": "Triglycerides",
+     "value": "112",
+     "unit": "mg/dL",
+     "range": "< 150",
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "file": "lipid_digital_l2.pdf",
+   "layout": 2,
+   "medium": "digital_pdf",
+   "special": "",
+   "synthetic": true,
+   "panel": "lipid",
+   "title": "LIPID PROFILE",
+   "laboratory": "Example City Pathology Lab",
+   "patient": {
+    "name": "Clara Fictional",
+    "id": "SYN-78070",
+    "age": 50,
+    "sex": "M",
+    "phone": "555-0125-9638"
+   },
+   "collected_printed": "2026-05-26",
+   "reported_printed": "2026-05-26",
+   "collected_iso": "2026-05-26",
+   "results": [
+    {
+     "test_id": "cholesterol_total",
+     "name": "Cholesterol, Total",
+     "value": "74",
+     "unit": "mg/dL",
+     "range": "< 200",
+     "flag": ""
+    },
+    {
+     "test_id": "hdl",
+     "name": "HDL",
+     "value": "86",
+     "unit": "mg/dL",
+     "range": "> 40",
+     "flag": ""
+    },
+    {
+     "test_id": "ldl",
+     "name": "LDL Cholesterol (Calculated)",
+     "value": "121",
+     "unit": "mg/dL",
+     "range": "< 130",
+     "flag": ""
+    },
+    {
+     "test_id": "triglycerides",
+     "name": "Serum Triglycerides",
+     "value": "176",
+     "unit": "mg/dL",
+     "range": "< 150",
+     "flag": "H"
+    }
+   ]
+  },
+  {
+   "file": "lipid_digital_l3.pdf",
+   "layout": 3,
+   "medium": "digital_pdf",
+   "special": "",
+   "synthetic": true,
+   "panel": "lipid",
+   "title": "LIPID PROFILE",
+   "laboratory": "Fictional Hills Hospital Laboratory",
+   "patient": {
+    "name": "Clara Testperson",
+    "id": "SYN-56130",
+    "age": 74,
+    "sex": "F",
+    "phone": "555-0155-9820"
+   },
+   "collected_printed": "26/09/2026",
+   "reported_printed": "26/09/2026",
+   "collected_iso": "2026-09-26",
+   "results": [
+    {
+     "test_id": "cholesterol_total",
+     "name": "Serum Cholesterol",
+     "value": "160",
+     "unit": "mg/dL",
+     "range": "< 200",
+     "flag": ""
+    },
+    {
+     "test_id": "hdl",
+     "name": "HDL-C",
+     "value": "62",
+     "unit": "mg/dL",
+     "range": "> 40",
+     "flag": ""
+    },
+    {
+     "test_id": "ldl",
+     "name": "LDL-C",
+     "value": "52",
+     "unit": "mg/dL",
+     "range": "< 130",
+     "flag": ""
+    },
+    {
+     "test_id": "triglycerides",
+     "name": "Triglycerides",
+     "value": "123",
+     "unit": "mg/dL",
+     "range": "< 150",
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "file": "lipid_digital_l4.pdf",
+   "layout": 4,
+   "medium": "digital_pdf",
+   "special": "",
+   "synthetic": true,
+   "panel": "lipid",
+   "title": "LIPID PROFILE",
+   "laboratory": "Example City Pathology Lab",
+   "patient": {
+    "name": "Bikram Mockwell",
+    "id": "SYN-32449",
+    "age": 26,
+    "sex": "F",
+    "phone": "555-0155-4039"
+   },
+   "collected_printed": "17 Feb 2026",
+   "reported_printed": "17 Feb 2026",
+   "collected_iso": "2026-02-17",
+   "results": [
+    {
+     "test_id": "cholesterol_total",
+     "name": "Total Cholesterol",
+     "value": "90",
+     "unit": "mg/dL",
+     "range": "< 200",
+     "flag": ""
+    },
+    {
+     "test_id": "hdl",
+     "name": "HDL Cholesterol",
+     "value": "58",
+     "unit": "mg/dL",
+     "range": "> 40",
+     "flag": ""
+    },
+    {
+     "test_id": "ldl",
+     "name": "LDL Cholesterol",
+     "value": "120",
+     "unit": "mg/dL",
+     "range": "< 130",
+     "flag": ""
+    },
+    {
+     "test_id": "triglycerides",
+     "name": "Triglycerides",
+     "value": "98",
+     "unit": "mg/dL",
+     "range": "< 150",
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "file": "kidney_digital_l1.pdf",
+   "layout": 1,
+   "medium": "digital_pdf",
+   "special": "",
+   "synthetic": true,
+   "panel": "kidney",
+   "title": "KIDNEY FUNCTION TEST",
+   "laboratory": "Example City Pathology Lab",
+   "patient": {
+    "name": "Gita Testperson",
+    "id": "SYN-17511",
+    "age": 26,
+    "sex": "F",
+    "phone": "555-0112-6077"
+   },
+   "collected_printed": "2026-07-13",
+   "reported_printed": "2026-07-13",
+   "collected_iso": "2026-07-13",
+   "results": [
+    {
+     "test_id": "creatinine",
+     "name": "Serum Creatinine",
+     "value": "0.99",
+     "unit": "mg/dL",
+     "range": "0.60 - 1.20",
+     "flag": ""
+    },
+    {
+     "test_id": "bun",
+     "name": "BUN",
+     "value": "18",
+     "unit": "mg/dL",
+     "range": "7 - 20",
+     "flag": ""
+    },
+    {
+     "test_id": "urea",
+     "name": "Blood Urea",
+     "value": "35",
+     "unit": "mg/dL",
+     "range": "15 - 43",
+     "flag": ""
+    },
+    {
+     "test_id": "egfr",
+     "name": "Estimated GFR",
+     "value": "47",
+     "unit": "mL/min/1.73m2",
+     "range": "> 60",
+     "flag": "L"
+    },
+    {
+     "test_id": "uric_acid",
+     "name": "Serum Uric Acid",
+     "value": "2.5",
+     "unit": "mg/dL",
+     "range": "3.5 - 7.2",
+     "flag": "L"
+    },
+    {
+     "test_id": "sodium",
+     "name": "Sodium (Na)",
+     "value": "138",
+     "unit": "mmol/L",
+     "range": "135 - 145",
+     "flag": ""
+    },
+    {
+     "test_id": "potassium",
+     "name": "Potassium (K)",
+     "value": "4.9",
+     "unit": "mmol/L",
+     "range": "3.5 - 5.1",
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "file": "kidney_digital_l2.pdf",
+   "layout": 2,
+   "medium": "digital_pdf",
+   "special": "",
+   "synthetic": true,
+   "panel": "kidney",
+   "title": "KIDNEY FUNCTION TEST",
+   "laboratory": "Example City Pathology Lab",
+   "patient": {
+    "name": "Ines Fictional",
+    "id": "SYN-60993",
+    "age": 38,
+    "sex": "M",
+    "phone": "555-0117-8155"
+   },
+   "collected_printed": "16/11/2026",
+   "reported_printed": "16/11/2026",
+   "collected_iso": "2026-11-16",
+   "results": [
+    {
+     "test_id": "creatinine",
+     "name": "Creatinine, Serum",
+     "value": "1.32",
+     "unit": "mg/dL",
+     "range": "0.60 - 1.20",
+     "flag": "H"
+    },
+    {
+     "test_id": "bun",
+     "name": "Blood Urea Nitrogen (BUN)",
+     "value": "16",
+     "unit": "mg/dL",
+     "range": "7 - 20",
+     "flag": ""
+    },
+    {
+     "test_id": "urea",
+     "name": "Serum Urea",
+     "value": "11",
+     "unit": "mg/dL",
+     "range": "15 - 43",
+     "flag": "L"
+    },
+    {
+     "test_id": "egfr",
+     "name": "eGFR (CKD-EPI)",
+     "value": "81",
+     "unit": "mL/min/1.73m2",
+     "range": "> 60",
+     "flag": ""
+    },
+    {
+     "test_id": "uric_acid",
+     "name": "Uric Acid",
+     "value": "3.9",
+     "unit": "mg/dL",
+     "range": "3.5 - 7.2",
+     "flag": ""
+    },
+    {
+     "test_id": "sodium",
+     "name": "Serum Sodium",
+     "value": "147",
+     "unit": "mmol/L",
+     "range": "135 - 145",
+     "flag": "H"
+    },
+    {
+     "test_id": "potassium",
+     "name": "Serum Potassium",
+     "value": "4.9",
+     "unit": "mmol/L",
+     "range": "3.5 - 5.1",
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "file": "kidney_digital_l3.pdf",
+   "layout": 3,
+   "medium": "digital_pdf",
+   "special": "",
+   "synthetic": true,
+   "panel": "kidney",
+   "title": "KIDNEY FUNCTION TEST",
+   "laboratory": "Imaginary Valley Diagnostics Laboratory",
+   "patient": {
+    "name": "Bikram Testperson",
+    "id": "SYN-26473",
+    "age": 53,
+    "sex": "M",
+    "phone": "555-0186-5951"
+   },
+   "collected_printed": "18 Oct 2026",
+   "reported_printed": "18 Oct 2026",
+   "collected_iso": "2026-10-18",
+   "results": [
+    {
+     "test_id": "creatinine",
+     "name": "Creatinine",
+     "value": "0.94",
+     "unit": "mg/dL",
+     "range": "0.60 - 1.20",
+     "flag": ""
+    },
+    {
+     "test_id": "bun",
+     "name": "Blood Urea Nitrogen",
+     "value": "12",
+     "unit": "mg/dL",
+     "range": "7 - 20",
+     "flag": ""
+    },
+    {
+     "test_id": "urea",
+     "name": "Urea",
+     "value": "27",
+     "unit": "mg/dL",
+     "range": "15 - 43",
+     "flag": ""
+    },
+    {
+     "test_id": "egfr",
+     "name": "eGFR",
+     "value": "70",
+     "unit": "mL/min/1.73m2",
+     "range": "> 60",
+     "flag": ""
+    },
+    {
+     "test_id": "uric_acid",
+     "name": "Uric Acid",
+     "value": "5.8",
+     "unit": "mg/dL",
+     "range": "3.5 - 7.2",
+     "flag": ""
+    },
+    {
+     "test_id": "sodium",
+     "name": "Sodium",
+     "value": "149",
+     "unit": "mmol/L",
+     "range": "135 - 145",
+     "flag": "H"
+    },
+    {
+     "test_id": "potassium",
+     "name": "Potassium",
+     "value": "4.0",
+     "unit": "mmol/L",
+     "range": "3.5 - 5.1",
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "file": "kidney_digital_l4.pdf",
+   "layout": 4,
+   "medium": "digital_pdf",
+   "special": "",
+   "synthetic": true,
+   "panel": "kidney",
+   "title": "KIDNEY FUNCTION TEST",
+   "laboratory": "Imaginary Valley Diagnostics Laboratory",
+   "patient": {
+    "name": "Asha Fictional",
+    "id": "SYN-80929",
+    "age": 50,
+    "sex": "M",
+    "phone": "555-0143-6156"
+   },
+   "collected_printed": "2026-04-17",
+   "reported_printed": "2026-04-17",
+   "collected_iso": "2026-04-17",
+   "results": [
+    {
+     "test_id": "creatinine",
+     "name": "Serum Creatinine",
+     "value": "0.96",
+     "unit": "mg/dL",
+     "range": "0.60 - 1.20",
+     "flag": ""
+    },
+    {
+     "test_id": "bun",
+     "name": "BUN",
+     "value": "10",
+     "unit": "mg/dL",
+     "range": "7 - 20",
+     "flag": ""
+    },
+    {
+     "test_id": "urea",
+     "name": "Blood Urea",
+     "value": "37",
+     "unit": "mg/dL",
+     "range": "15 - 43",
+     "flag": ""
+    },
+    {
+     "test_id": "egfr",
+     "name": "Estimated GFR",
+     "value": "128",
+     "unit": "mL/min/1.73m2",
+     "range": "> 60",
+     "flag": ""
+    },
+    {
+     "test_id": "uric_acid",
+     "name": "Serum Uric Acid",
+     "value": "5.4",
+     "unit": "mg/dL",
+     "range": "3.5 - 7.2",
+     "flag": ""
+    },
+    {
+     "test_id": "sodium",
+     "name": "Sodium (Na)",
+     "value": "123",
+     "unit": "mmol/L",
+     "range": "135 - 145",
+     "flag": "L"
+    },
+    {
+     "test_id": "potassium",
+     "name": "Potassium (K)",
+     "value": "5.6",
+     "unit": "mmol/L",
+     "range": "3.5 - 5.1",
+     "flag": "H"
+    }
+   ]
+  },
+  {
+   "file": "liver_digital_l1.pdf",
+   "layout": 1,
+   "medium": "digital_pdf",
+   "special": "",
+   "synthetic": true,
+   "panel": "liver",
+   "title": "LIVER FUNCTION TEST",
+   "laboratory": "Imaginary Valley Diagnostics Laboratory",
+   "patient": {
+    "name": "Dev Placeholder",
+    "id": "SYN-29771",
+    "age": 79,
+    "sex": "M",
+    "phone": "555-0156-4809"
+   },
+   "collected_printed": "20/08/2026",
+   "reported_printed": "20/08/2026",
+   "collected_iso": "2026-08-20",
+   "results": [
+    {
+     "test_id": "alt",
+     "name": "SGPT",
+     "value": "23",
+     "unit": "U/L",
+     "range": "7 - 56",
+     "flag": ""
+    },
+    {
+     "test_id": "ast",
+     "name": "SGOT",
+     "value": "47",
+     "unit": "U/L",
+     "range": "10 - 40",
+     "flag": "H"
+    },
+    {
+     "test_id": "alp",
+     "name": "Alkaline Phosphatase (ALP)",
+     "value": "92",
+     "unit": "U/L",
+     "range": "44 - 147",
+     "flag": ""
+    },
+    {
+     "test_id": "bilirubin_total",
+     "name": "Bilirubin Total",
+     "value": "1.7",
+     "unit": "mg/dL",
+     "range": "0.1 - 1.2",
+     "flag": "H"
+    },
+    {
+     "test_id": "bilirubin_direct",
+     "name": "Bilirubin (Direct)",
+     "value": "0.1",
+     "unit": "mg/dL",
+     "range": "0.0 - 0.3",
+     "flag": ""
+    },
+    {
+     "test_id": "albumin",
+     "name": "Albumin",
+     "value": "4.1",
+     "unit": "g/dL",
+     "range": "3.5 - 5.0",
+     "flag": ""
+    },
+    {
+     "test_id": "total_protein",
+     "name": "Protein, Total",
+     "value": "6.2",
+     "unit": "g/dL",
+     "range": "6.0 - 8.3",
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "file": "liver_digital_l2.pdf",
+   "layout": 2,
+   "medium": "digital_pdf",
+   "special": "",
+   "synthetic": true,
+   "panel": "liver",
+   "title": "LIVER FUNCTION TEST",
+   "laboratory": "Fictional Hills Hospital Laboratory",
+   "patient": {
+    "name": "Gita Testperson",
+    "id": "SYN-93770",
+    "age": 31,
+    "sex": "F",
+    "phone": "555-0148-7107"
+   },
+   "collected_printed": "24 Sep 2026",
+   "reported_printed": "24 Sep 2026",
+   "collected_iso": "2026-09-24",
+   "results": [
+    {
+     "test_id": "alt",
+     "name": "ALT",
+     "value": "22",
+     "unit": "U/L",
+     "range": "7 - 56",
+     "flag": ""
+    },
+    {
+     "test_id": "ast",
+     "name": "AST",
+     "value": "9",
+     "unit": "U/L",
+     "range": "10 - 40",
+     "flag": "L"
+    },
+    {
+     "test_id": "alp",
+     "name": "ALP",
+     "value": "178",
+     "unit": "U/L",
+     "range": "44 - 147",
+     "flag": "H"
+    },
+    {
+     "test_id": "bilirubin_total",
+     "name": "Total Bilirubin",
+     "value": "1.6",
+     "unit": "mg/dL",
+     "range": "0.1 - 1.2",
+     "flag": "H"
+    },
+    {
+     "test_id": "bilirubin_direct",
+     "name": "Direct Bilirubin",
+     "value": "0.1",
+     "unit": "mg/dL",
+     "range": "0.0 - 0.3",
+     "flag": ""
+    },
+    {
+     "test_id": "albumin",
+     "name": "Albumin",
+     "value": "4.3",
+     "unit": "g/dL",
+     "range": "3.5 - 5.0",
+     "flag": ""
+    },
+    {
+     "test_id": "total_protein",
+     "name": "Total Protein",
+     "value": "9.3",
+     "unit": "g/dL",
+     "range": "6.0 - 8.3",
+     "flag": "H"
+    }
+   ]
+  },
+  {
+   "file": "liver_digital_l3.pdf",
+   "layout": 3,
+   "medium": "digital_pdf",
+   "special": "",
+   "synthetic": true,
+   "panel": "liver",
+   "title": "LIVER FUNCTION TEST",
+   "laboratory": "Imaginary Valley Diagnostics Laboratory",
+   "patient": {
+    "name": "Bikram Sampleton",
+    "id": "SYN-61014",
+    "age": 41,
+    "sex": "M",
+    "phone": "555-0149-1681"
+   },
+   "collected_printed": "2026-09-18",
+   "reported_printed": "2026-09-18",
+   "collected_iso": "2026-09-18",
+   "results": [
+    {
+     "test_id": "alt",
+     "name": "ALT (SGPT)",
+     "value": "5",
+     "unit": "U/L",
+     "range": "7 - 56",
+     "flag": "L"
+    },
+    {
+     "test_id": "ast",
+     "name": "AST (SGOT)",
+     "value": "35",
+     "unit": "U/L",
+     "range": "10 - 40",
+     "flag": ""
+    },
+    {
+     "test_id": "alp",
+     "name": "Alkaline Phosphatase",
+     "value": "78",
+     "unit": "U/L",
+     "range": "44 - 147",
+     "flag": ""
+    },
+    {
+     "test_id": "bilirubin_total",
+     "name": "Bilirubin, Total",
+     "value": "0.6",
+     "unit": "mg/dL",
+     "range": "0.1 - 1.2",
+     "flag": ""
+    },
+    {
+     "test_id": "bilirubin_direct",
+     "name": "Bilirubin, Direct",
+     "value": "0.4",
+     "unit": "mg/dL",
+     "range": "0.0 - 0.3",
+     "flag": "H"
+    },
+    {
+     "test_id": "albumin",
+     "name": "Serum Albumin",
+     "value": "5.5",
+     "unit": "g/dL",
+     "range": "3.5 - 5.0",
+     "flag": "H"
+    },
+    {
+     "test_id": "total_protein",
+     "name": "Total Protein",
+     "value": "8.8",
+     "unit": "g/dL",
+     "range": "6.0 - 8.3",
+     "flag": "H"
+    }
+   ]
+  },
+  {
+   "file": "liver_digital_l4.pdf",
+   "layout": 4,
+   "medium": "digital_pdf",
+   "special": "",
+   "synthetic": true,
+   "panel": "liver",
+   "title": "LIVER FUNCTION TEST",
+   "laboratory": "Fictional Hills Hospital Laboratory",
+   "patient": {
+    "name": "Asha Sampleton",
+    "id": "SYN-51244",
+    "age": 54,
+    "sex": "F",
+    "phone": "555-0130-1465"
+   },
+   "collected_printed": "18/12/2026",
+   "reported_printed": "18/12/2026",
+   "collected_iso": "2026-12-18",
+   "results": [
+    {
+     "test_id": "alt",
+     "name": "SGPT",
+     "value": "71",
+     "unit": "U/L",
+     "range": "7 - 56",
+     "flag": "H"
+    },
+    {
+     "test_id": "ast",
+     "name": "SGOT",
+     "value": "51",
+     "unit": "U/L",
+     "range": "10 - 40",
+     "flag": "H"
+    },
+    {
+     "test_id": "alp",
+     "name": "Alkaline Phosphatase (ALP)",
+     "value": "85",
+     "unit": "U/L",
+     "range": "44 - 147",
+     "flag": ""
+    },
+    {
+     "test_id": "bilirubin_total",
+     "name": "Bilirubin Total",
+     "value": "0.4",
+     "unit": "mg/dL",
+     "range": "0.1 - 1.2",
+     "flag": ""
+    },
+    {
+     "test_id": "bilirubin_direct",
+     "name": "Bilirubin (Direct)",
+     "value": "0.2",
+     "unit": "mg/dL",
+     "range": "0.0 - 0.3",
+     "flag": ""
+    },
+    {
+     "test_id": "albumin",
+     "name": "Albumin",
+     "value": "4.8",
+     "unit": "g/dL",
+     "range": "3.5 - 5.0",
+     "flag": ""
+    },
+    {
+     "test_id": "total_protein",
+     "name": "Protein, Total",
+     "value": "7.8",
+     "unit": "g/dL",
+     "range": "6.0 - 8.3",
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "file": "thyroid_digital_l1.pdf",
+   "layout": 1,
+   "medium": "digital_pdf",
+   "special": "",
+   "synthetic": true,
+   "panel": "thyroid",
+   "title": "THYROID FUNCTION TEST",
+   "laboratory": "Example City Pathology Lab",
+   "patient": {
+    "name": "Jonas Fictional",
+    "id": "SYN-94875",
+    "age": 27,
+    "sex": "M",
+    "phone": "555-0170-9171"
+   },
+   "collected_printed": "15 Jul 2026",
+   "reported_printed": "15 Jul 2026",
+   "collected_iso": "2026-07-15",
+   "results": [
+    {
+     "test_id": "tsh",
+     "name": "TSH",
+     "value": "2.51",
+     "unit": "uIU/mL",
+     "range": "0.40 - 4.50",
+     "flag": ""
+    },
+    {
+     "test_id": "free_t4",
+     "name": "Free T4",
+     "value": "2.17",
+     "unit": "ng/dL",
+     "range": "0.80 - 1.80",
+     "flag": "H"
+    },
+    {
+     "test_id": "free_t3",
+     "name": "Free T3",
+     "value": "3.4",
+     "unit": "pg/mL",
+     "range": "2.0 - 4.4",
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "file": "thyroid_digital_l2.pdf",
+   "layout": 2,
+   "medium": "digital_pdf",
+   "special": "",
+   "synthetic": true,
+   "panel": "thyroid",
+   "title": "THYROID FUNCTION TEST",
+   "laboratory": "Imaginary Valley Diagnostics Laboratory",
+   "patient": {
+    "name": "Hugo Fictional",
+    "id": "SYN-44773",
+    "age": 68,
+    "sex": "F",
+    "phone": "555-0131-6324"
+   },
+   "collected_printed": "2026-02-15",
+   "reported_printed": "2026-02-15",
+   "collected_iso": "2026-02-15",
+   "results": [
+    {
+     "test_id": "tsh",
+     "name": "Thyroid Stimulating Hormone (TSH)",
+     "value": "2.65",
+     "unit": "uIU/mL",
+     "range": "0.40 - 4.50",
+     "flag": ""
+    },
+    {
+     "test_id": "free_t4",
+     "name": "Free Thyroxine (FT4)",
+     "value": "1.62",
+     "unit": "ng/dL",
+     "range": "0.80 - 1.80",
+     "flag": ""
+    },
+    {
+     "test_id": "free_t3",
+     "name": "Free Triiodothyronine (FT3)",
+     "value": "1.6",
+     "unit": "pg/mL",
+     "range": "2.0 - 4.4",
+     "flag": "L"
+    }
+   ]
+  },
+  {
+   "file": "thyroid_digital_l3.pdf",
+   "layout": 3,
+   "medium": "digital_pdf",
+   "special": "",
+   "synthetic": true,
+   "panel": "thyroid",
+   "title": "THYROID FUNCTION TEST",
+   "laboratory": "Imaginary Valley Diagnostics Laboratory",
+   "patient": {
+    "name": "Hugo Sampleton",
+    "id": "SYN-55684",
+    "age": 68,
+    "sex": "M",
+    "phone": "555-0162-7252"
+   },
+   "collected_printed": "23/03/2026",
+   "reported_printed": "23/03/2026",
+   "collected_iso": "2026-03-23",
+   "results": [
+    {
+     "test_id": "tsh",
+     "name": "TSH",
+     "value": "2.26",
+     "unit": "uIU/mL",
+     "range": "0.40 - 4.50",
+     "flag": ""
+    },
+    {
+     "test_id": "free_t4",
+     "name": "FT4",
+     "value": "1.49",
+     "unit": "ng/dL",
+     "range": "0.80 - 1.80",
+     "flag": ""
+    },
+    {
+     "test_id": "free_t3",
+     "name": "FT3",
+     "value": "2.9",
+     "unit": "pg/mL",
+     "range": "2.0 - 4.4",
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "file": "thyroid_digital_l4.pdf",
+   "layout": 4,
+   "medium": "digital_pdf",
+   "special": "",
+   "synthetic": true,
+   "panel": "thyroid",
+   "title": "THYROID FUNCTION TEST",
+   "laboratory": "Example City Pathology Lab",
+   "patient": {
+    "name": "Hugo Fictional",
+    "id": "SYN-29052",
+    "age": 54,
+    "sex": "M",
+    "phone": "555-0139-6435"
+   },
+   "collected_printed": "16 Jun 2026",
+   "reported_printed": "16 Jun 2026",
+   "collected_iso": "2026-06-16",
+   "results": [
+    {
+     "test_id": "tsh",
+     "name": "TSH",
+     "value": "5.79",
+     "unit": "uIU/mL",
+     "range": "0.40 - 4.50",
+     "flag": "H"
+    },
+    {
+     "test_id": "free_t4",
+     "name": "Free T4",
+     "value": "1.13",
+     "unit": "ng/dL",
+     "range": "0.80 - 1.80",
+     "flag": ""
+    },
+    {
+     "test_id": "free_t3",
+     "name": "Free T3",
+     "value": "3.0",
+     "unit": "pg/mL",
+     "range": "2.0 - 4.4",
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "file": "cbc_scanned.pdf",
+   "layout": 1,
+   "medium": "scanned_pdf",
+   "special": "",
+   "synthetic": true,
+   "panel": "cbc",
+   "title": "COMPLETE BLOOD COUNT",
+   "laboratory": "Fictional Hills Hospital Laboratory",
+   "patient": {
+    "name": "Farid Mockwell",
+    "id": "SYN-54149",
+    "age": 26,
+    "sex": "M",
+    "phone": "555-0196-9952"
+   },
+   "collected_printed": "13 Sep 2026",
+   "reported_printed": "13 Sep 2026",
+   "collected_iso": "2026-09-13",
+   "results": [
+    {
+     "test_id": "hemoglobin",
+     "name": "Hemoglobin",
+     "value": "13.8",
+     "unit": "g/dL",
+     "range": "12.0 - 16.0",
+     "flag": ""
+    },
+    {
+     "test_id": "rbc",
+     "name": "RBC Count",
+     "value": "3.63",
+     "unit": "x10^6/uL",
+     "range": "4.00 - 5.50",
+     "flag": "L"
+    },
+    {
+     "test_id": "wbc",
+     "name": "WBC Count",
+     "value": "5.7",
+     "unit": "x10^3/uL",
+     "range": "4.0 - 11.0",
+     "flag": ""
+    },
+    {
+     "test_id": "platelets",
+     "name": "Platelet Count",
+     "value": "315",
+     "unit": "x10^3/uL",
+     "range": "150 - 400",
+     "flag": ""
+    },
+    {
+     "test_id": "hematocrit",
+     "name": "Hematocrit",
+     "value": "41.6",
+     "unit": "%",
+     "range": "36.0 - 46.0",
+     "flag": ""
+    },
+    {
+     "test_id": "mcv",
+     "name": "MCV",
+     "value": "58.9",
+     "unit": "fL",
+     "range": "80.0 - 100.0",
+     "flag": "L"
+    },
+    {
+     "test_id": "mch",
+     "name": "MCH",
+     "value": "35.6",
+     "unit": "pg",
+     "range": "27.0 - 33.0",
+     "flag": "H"
+    },
+    {
+     "test_id": "mchc",
+     "name": "MCHC",
+     "value": "32.4",
+     "unit": "g/dL",
+     "range": "32.0 - 36.0",
+     "flag": ""
+    },
+    {
+     "test_id": "neutrophils",
+     "name": "Neutrophils",
+     "value": "31",
+     "unit": "%",
+     "range": "40 - 75",
+     "flag": "L"
+    },
+    {
+     "test_id": "lymphocytes",
+     "name": "Lymphocytes",
+     "value": "14",
+     "unit": "%",
+     "range": "20 - 45",
+     "flag": "L"
+    },
+    {
+     "test_id": "monocytes",
+     "name": "Monocytes",
+     "value": "8",
+     "unit": "%",
+     "range": "2 - 10",
+     "flag": ""
+    },
+    {
+     "test_id": "eosinophils",
+     "name": "Eosinophils",
+     "value": "1",
+     "unit": "%",
+     "range": "1 - 6",
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "file": "cbc_photo.jpg",
+   "layout": 4,
+   "medium": "image",
+   "special": "",
+   "synthetic": true,
+   "panel": "cbc",
+   "title": "COMPLETE BLOOD COUNT",
+   "laboratory": "Imaginary Valley Diagnostics Laboratory",
+   "patient": {
+    "name": "Jonas Mockwell",
+    "id": "SYN-76311",
+    "age": 31,
+    "sex": "M",
+    "phone": "555-0121-8874"
+   },
+   "collected_printed": "2026-12-17",
+   "reported_printed": "2026-12-17",
+   "collected_iso": "2026-12-17",
+   "results": [
+    {
+     "test_id": "hemoglobin",
+     "name": "Haemoglobin (Hb)",
+     "value": "13.9",
+     "unit": "g/dL",
+     "range": "12.0 - 16.0",
+     "flag": ""
+    },
+    {
+     "test_id": "rbc",
+     "name": "Red Blood Cells",
+     "value": "4.81",
+     "unit": "x10^6/uL",
+     "range": "4.00 - 5.50",
+     "flag": ""
+    },
+    {
+     "test_id": "wbc",
+     "name": "Total Leucocyte Count",
+     "value": "12.7",
+     "unit": "x10^3/uL",
+     "range": "4.0 - 11.0",
+     "flag": "H"
+    },
+    {
+     "test_id": "platelets",
+     "name": "Platelets",
+     "value": "205",
+     "unit": "x10^3/uL",
+     "range": "150 - 400",
+     "flag": ""
+    },
+    {
+     "test_id": "hematocrit",
+     "name": "PCV",
+     "value": "41.0",
+     "unit": "%",
+     "range": "36.0 - 46.0",
+     "flag": ""
+    },
+    {
+     "test_id": "mcv",
+     "name": "Mean Corpuscular Volume",
+     "value": "83.8",
+     "unit": "fL",
+     "range": "80.0 - 100.0",
+     "flag": ""
+    },
+    {
+     "test_id": "mch",
+     "name": "MCH",
+     "value": "29.0",
+     "unit": "pg",
+     "range": "27.0 - 33.0",
+     "flag": ""
+    },
+    {
+     "test_id": "mchc",
+     "name": "MCHC",
+     "value": "34.0",
+     "unit": "g/dL",
+     "range": "32.0 - 36.0",
+     "flag": ""
+    },
+    {
+     "test_id": "neutrophils",
+     "name": "Neutrophils",
+     "value": "48",
+     "unit": "%",
+     "range": "40 - 75",
+     "flag": ""
+    },
+    {
+     "test_id": "lymphocytes",
+     "name": "Lymphocytes",
+     "value": "30",
+     "unit": "%",
+     "range": "20 - 45",
+     "flag": ""
+    },
+    {
+     "test_id": "monocytes",
+     "name": "Monocytes",
+     "value": "7",
+     "unit": "%",
+     "range": "2 - 10",
+     "flag": ""
+    },
+    {
+     "test_id": "eosinophils",
+     "name": "Eosinophils",
+     "value": "1",
+     "unit": "%",
+     "range": "1 - 6",
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "file": "glucose_scanned.pdf",
+   "layout": 4,
+   "medium": "scanned_pdf",
+   "special": "",
+   "synthetic": true,
+   "panel": "glucose",
+   "title": "BLOOD GLUCOSE TESTS",
+   "laboratory": "Imaginary Valley Diagnostics Laboratory",
+   "patient": {
+    "name": "Elena Testperson",
+    "id": "SYN-61771",
+    "age": 38,
+    "sex": "M",
+    "phone": "555-0180-1767"
+   },
+   "collected_printed": "2026-04-15",
+   "reported_printed": "2026-04-15",
+   "collected_iso": "2026-04-15",
+   "results": [
+    {
+     "test_id": "glucose_fasting",
+     "name": "Glucose, Fasting",
+     "value": "59",
+     "unit": "mg/dL",
+     "range": "70 - 99",
+     "flag": "L"
+    },
+    {
+     "test_id": "glucose_random",
+     "name": "Glucose (Random)",
+     "value": "103",
+     "unit": "mg/dL",
+     "range": "< 140",
+     "flag": ""
+    },
+    {
+     "test_id": "hba1c",
+     "name": "Glycated Hemoglobin (HbA1c)",
+     "value": "3.3",
+     "unit": "%",
+     "range": "< 5.7",
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "file": "glucose_photo.png",
+   "layout": 1,
+   "medium": "image",
+   "special": "",
+   "synthetic": true,
+   "panel": "glucose",
+   "title": "BLOOD GLUCOSE TESTS",
+   "laboratory": "Imaginary Valley Diagnostics Laboratory",
+   "patient": {
+    "name": "Gita Sampleton",
+    "id": "SYN-97583",
+    "age": 76,
+    "sex": "M",
+    "phone": "555-0112-8111"
+   },
+   "collected_printed": "22/04/2026",
+   "reported_printed": "22/04/2026",
+   "collected_iso": "2026-04-22",
+   "results": [
+    {
+     "test_id": "glucose_fasting",
+     "name": "Blood Sugar (Fasting)",
+     "value": "101",
+     "unit": "mg/dL",
+     "range": "70 - 99",
+     "flag": "H"
+    },
+    {
+     "test_id": "glucose_random",
+     "name": "Random Blood Sugar",
+     "value": "119",
+     "unit": "mg/dL",
+     "range": "< 140",
+     "flag": ""
+    },
+    {
+     "test_id": "hba1c",
+     "name": "Hemoglobin A1c",
+     "value": "7.0",
+     "unit": "%",
+     "range": "< 5.7",
+     "flag": "H"
+    }
+   ]
+  },
+  {
+   "file": "lipid_scanned.pdf",
+   "layout": 2,
+   "medium": "scanned_pdf",
+   "special": "",
+   "synthetic": true,
+   "panel": "lipid",
+   "title": "LIPID PROFILE",
+   "laboratory": "Fictional Hills Hospital Laboratory",
+   "patient": {
+    "name": "Gita Placeholder",
+    "id": "SYN-14298",
+    "age": 54,
+    "sex": "F",
+    "phone": "555-0154-1148"
+   },
+   "collected_printed": "26/07/2026",
+   "reported_printed": "26/07/2026",
+   "collected_iso": "2026-07-26",
+   "results": [
+    {
+     "test_id": "cholesterol_total",
+     "name": "Serum Cholesterol",
+     "value": "237",
+     "unit": "mg/dL",
+     "range": "< 200",
+     "flag": "H"
+    },
+    {
+     "test_id": "hdl",
+     "name": "HDL-C",
+     "value": "59",
+     "unit": "mg/dL",
+     "range": "> 40",
+     "flag": ""
+    },
+    {
+     "test_id": "ldl",
+     "name": "LDL-C",
+     "value": "156",
+     "unit": "mg/dL",
+     "range": "< 130",
+     "flag": "H"
+    },
+    {
+     "test_id": "triglycerides",
+     "name": "Triglycerides",
+     "value": "183",
+     "unit": "mg/dL",
+     "range": "< 150",
+     "flag": "H"
+    }
+   ]
+  },
+  {
+   "file": "lipid_photo.jpg",
+   "layout": 3,
+   "medium": "image",
+   "special": "",
+   "synthetic": true,
+   "panel": "lipid",
+   "title": "LIPID PROFILE",
+   "laboratory": "Example City Pathology Lab",
+   "patient": {
+    "name": "Elena Testperson",
+    "id": "SYN-38679",
+    "age": 76,
+    "sex": "F",
+    "phone": "555-0128-2265"
+   },
+   "collected_printed": "24 Oct 2026",
+   "reported_printed": "24 Oct 2026",
+   "collected_iso": "2026-10-24",
+   "results": [
+    {
+     "test_id": "cholesterol_total",
+     "name": "Total Cholesterol",
+     "value": "142",
+     "unit": "mg/dL",
+     "range": "< 200",
+     "flag": ""
+    },
+    {
+     "test_id": "hdl",
+     "name": "HDL Cholesterol",
+     "value": "48",
+     "unit": "mg/dL",
+     "range": "> 40",
+     "flag": ""
+    },
+    {
+     "test_id": "ldl",
+     "name": "LDL Cholesterol",
+     "value": "120",
+     "unit": "mg/dL",
+     "range": "< 130",
+     "flag": ""
+    },
+    {
+     "test_id": "triglycerides",
+     "name": "Triglycerides",
+     "value": "87",
+     "unit": "mg/dL",
+     "range": "< 150",
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "file": "kidney_scanned.pdf",
+   "layout": 1,
+   "medium": "scanned_pdf",
+   "special": "",
+   "synthetic": true,
+   "panel": "kidney",
+   "title": "KIDNEY FUNCTION TEST",
+   "laboratory": "Example City Pathology Lab",
+   "patient": {
+    "name": "Hugo Fictional",
+    "id": "SYN-46415",
+    "age": 64,
+    "sex": "F",
+    "phone": "555-0172-7443"
+   },
+   "collected_printed": "20 Jan 2026",
+   "reported_printed": "20 Jan 2026",
+   "collected_iso": "2026-01-20",
+   "results": [
+    {
+     "test_id": "creatinine",
+     "name": "Creatinine",
+     "value": "0.55",
+     "unit": "mg/dL",
+     "range": "0.60 - 1.20",
+     "flag": "L"
+    },
+    {
+     "test_id": "bun",
+     "name": "Blood Urea Nitrogen",
+     "value": "6",
+     "unit": "mg/dL",
+     "range": "7 - 20",
+     "flag": "L"
+    },
+    {
+     "test_id": "urea",
+     "name": "Urea",
+     "value": "29",
+     "unit": "mg/dL",
+     "range": "15 - 43",
+     "flag": ""
+    },
+    {
+     "test_id": "egfr",
+     "name": "eGFR",
+     "value": "68",
+     "unit": "mL/min/1.73m2",
+     "range": "> 60",
+     "flag": ""
+    },
+    {
+     "test_id": "uric_acid",
+     "name": "Uric Acid",
+     "value": "6.5",
+     "unit": "mg/dL",
+     "range": "3.5 - 7.2",
+     "flag": ""
+    },
+    {
+     "test_id": "sodium",
+     "name": "Sodium",
+     "value": "116",
+     "unit": "mmol/L",
+     "range": "135 - 145",
+     "flag": "L"
+    },
+    {
+     "test_id": "potassium",
+     "name": "Potassium",
+     "value": "4.6",
+     "unit": "mmol/L",
+     "range": "3.5 - 5.1",
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "file": "kidney_photo.png",
+   "layout": 2,
+   "medium": "image",
+   "special": "",
+   "synthetic": true,
+   "panel": "kidney",
+   "title": "KIDNEY FUNCTION TEST",
+   "laboratory": "Imaginary Valley Diagnostics Laboratory",
+   "patient": {
+    "name": "Bikram Fictional",
+    "id": "SYN-94067",
+    "age": 71,
+    "sex": "F",
+    "phone": "555-0156-7943"
+   },
+   "collected_printed": "2026-10-25",
+   "reported_printed": "2026-10-25",
+   "collected_iso": "2026-10-25",
+   "results": [
+    {
+     "test_id": "creatinine",
+     "name": "Serum Creatinine",
+     "value": "0.78",
+     "unit": "mg/dL",
+     "range": "0.60 - 1.20",
+     "flag": ""
+    },
+    {
+     "test_id": "bun",
+     "name": "BUN",
+     "value": "11",
+     "unit": "mg/dL",
+     "range": "7 - 20",
+     "flag": ""
+    },
+    {
+     "test_id": "urea",
+     "name": "Blood Urea",
+     "value": "27",
+     "unit": "mg/dL",
+     "range": "15 - 43",
+     "flag": ""
+    },
+    {
+     "test_id": "egfr",
+     "name": "Estimated GFR",
+     "value": "45",
+     "unit": "mL/min/1.73m2",
+     "range": "> 60",
+     "flag": "L"
+    },
+    {
+     "test_id": "uric_acid",
+     "name": "Serum Uric Acid",
+     "value": "2.6",
+     "unit": "mg/dL",
+     "range": "3.5 - 7.2",
+     "flag": "L"
+    },
+    {
+     "test_id": "sodium",
+     "name": "Sodium (Na)",
+     "value": "141",
+     "unit": "mmol/L",
+     "range": "135 - 145",
+     "flag": ""
+    },
+    {
+     "test_id": "potassium",
+     "name": "Potassium (K)",
+     "value": "3.0",
+     "unit": "mmol/L",
+     "range": "3.5 - 5.1",
+     "flag": "L"
+    }
+   ]
+  },
+  {
+   "file": "liver_scanned.pdf",
+   "layout": 4,
+   "medium": "scanned_pdf",
+   "special": "",
+   "synthetic": true,
+   "panel": "liver",
+   "title": "LIVER FUNCTION TEST",
+   "laboratory": "Example City Pathology Lab",
+   "patient": {
+    "name": "Gita Placeholder",
+    "id": "SYN-44156",
+    "age": 25,
+    "sex": "F",
+    "phone": "555-0168-3149"
+   },
+   "collected_printed": "2026-06-18",
+   "reported_printed": "2026-06-18",
+   "collected_iso": "2026-06-18",
+   "results": [
+    {
+     "test_id": "alt",
+     "name": "ALT (SGPT)",
+     "value": "38",
+     "unit": "U/L",
+     "range": "7 - 56",
+     "flag": ""
+    },
+    {
+     "test_id": "ast",
+     "name": "AST (SGOT)",
+     "value": "45",
+     "unit": "U/L",
+     "range": "10 - 40",
+     "flag": "H"
+    },
+    {
+     "test_id": "alp",
+     "name": "Alkaline Phosphatase",
+     "value": "33",
+     "unit": "U/L",
+     "range": "44 - 147",
+     "flag": "L"
+    },
+    {
+     "test_id": "bilirubin_total",
+     "name": "Bilirubin, Total",
+     "value": "1.0",
+     "unit": "mg/dL",
+     "range": "0.1 - 1.2",
+     "flag": ""
+    },
+    {
+     "test_id": "bilirubin_direct",
+     "name": "Bilirubin, Direct",
+     "value": "0.1",
+     "unit": "mg/dL",
+     "range": "0.0 - 0.3",
+     "flag": ""
+    },
+    {
+     "test_id": "albumin",
+     "name": "Serum Albumin",
+     "value": "4.3",
+     "unit": "g/dL",
+     "range": "3.5 - 5.0",
+     "flag": ""
+    },
+    {
+     "test_id": "total_protein",
+     "name": "Total Protein",
+     "value": "7.6",
+     "unit": "g/dL",
+     "range": "6.0 - 8.3",
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "file": "liver_photo.jpg",
+   "layout": 1,
+   "medium": "image",
+   "special": "",
+   "synthetic": true,
+   "panel": "liver",
+   "title": "LIVER FUNCTION TEST",
+   "laboratory": "Imaginary Valley Diagnostics Laboratory",
+   "patient": {
+    "name": "Asha Fictional",
+    "id": "SYN-82000",
+    "age": 50,
+    "sex": "M",
+    "phone": "555-0168-3381"
+   },
+   "collected_printed": "19/11/2026",
+   "reported_printed": "19/11/2026",
+   "collected_iso": "2026-11-19",
+   "results": [
+    {
+     "test_id": "alt",
+     "name": "SGPT",
+     "value": "30",
+     "unit": "U/L",
+     "range": "7 - 56",
+     "flag": ""
+    },
+    {
+     "test_id": "ast",
+     "name": "SGOT",
+     "value": "42",
+     "unit": "U/L",
+     "range": "10 - 40",
+     "flag": "H"
+    },
+    {
+     "test_id": "alp",
+     "name": "Alkaline Phosphatase (ALP)",
+     "value": "166",
+     "unit": "U/L",
+     "range": "44 - 147",
+     "flag": "H"
+    },
+    {
+     "test_id": "bilirubin_total",
+     "name": "Bilirubin Total",
+     "value": "1.7",
+     "unit": "mg/dL",
+     "range": "0.1 - 1.2",
+     "flag": "H"
+    },
+    {
+     "test_id": "bilirubin_direct",
+     "name": "Bilirubin (Direct)",
+     "value": "0.2",
+     "unit": "mg/dL",
+     "range": "0.0 - 0.3",
+     "flag": ""
+    },
+    {
+     "test_id": "albumin",
+     "name": "Albumin",
+     "value": "4.5",
+     "unit": "g/dL",
+     "range": "3.5 - 5.0",
+     "flag": ""
+    },
+    {
+     "test_id": "total_protein",
+     "name": "Protein, Total",
+     "value": "4.4",
+     "unit": "g/dL",
+     "range": "6.0 - 8.3",
+     "flag": "L"
+    }
+   ]
+  },
+  {
+   "file": "thyroid_scanned.pdf",
+   "layout": 3,
+   "medium": "scanned_pdf",
+   "special": "",
+   "synthetic": true,
+   "panel": "thyroid",
+   "title": "THYROID FUNCTION TEST",
+   "laboratory": "Imaginary Valley Diagnostics Laboratory",
+   "patient": {
+    "name": "Hugo Placeholder",
+    "id": "SYN-75094",
+    "age": 45,
+    "sex": "M",
+    "phone": "555-0165-8025"
+   },
+   "collected_printed": "26/06/2026",
+   "reported_printed": "26/06/2026",
+   "collected_iso": "2026-06-26",
+   "results": [
+    {
+     "test_id": "tsh",
+     "name": "TSH",
+     "value": "0.36",
+     "unit": "uIU/mL",
+     "range": "0.40 - 4.50",
+     "flag": "L"
+    },
+    {
+     "test_id": "free_t4",
+     "name": "FT4",
+     "value": "1.24",
+     "unit": "ng/dL",
+     "range": "0.80 - 1.80",
+     "flag": ""
+    },
+    {
+     "test_id": "free_t3",
+     "name": "FT3",
+     "value": "4.9",
+     "unit": "pg/mL",
+     "range": "2.0 - 4.4",
+     "flag": "H"
+    }
+   ]
+  },
+  {
+   "file": "thyroid_photo.png",
+   "layout": 4,
+   "medium": "image",
+   "special": "",
+   "synthetic": true,
+   "panel": "thyroid",
+   "title": "THYROID FUNCTION TEST",
+   "laboratory": "Fictional Hills Hospital Laboratory",
+   "patient": {
+    "name": "Bikram Placeholder",
+    "id": "SYN-77883",
+    "age": 25,
+    "sex": "F",
+    "phone": "555-0148-3752"
+   },
+   "collected_printed": "26 Mar 2026",
+   "reported_printed": "26 Mar 2026",
+   "collected_iso": "2026-03-26",
+   "results": [
+    {
+     "test_id": "tsh",
+     "name": "TSH",
+     "value": "1.81",
+     "unit": "uIU/mL",
+     "range": "0.40 - 4.50",
+     "flag": ""
+    },
+    {
+     "test_id": "free_t4",
+     "name": "Free T4",
+     "value": "1.52",
+     "unit": "ng/dL",
+     "range": "0.80 - 1.80",
+     "flag": ""
+    },
+    {
+     "test_id": "free_t3",
+     "name": "Free T3",
+     "value": "3.8",
+     "unit": "pg/mL",
+     "range": "2.0 - 4.4",
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "file": "special_missing_ranges.pdf",
+   "layout": 1,
+   "medium": "digital_pdf",
+   "special": "missing_ranges",
+   "synthetic": true,
+   "panel": "kidney",
+   "title": "KIDNEY FUNCTION TEST",
+   "laboratory": "Example City Pathology Lab",
+   "patient": {
+    "name": "Farid Mockwell",
+    "id": "SYN-33695",
+    "age": 64,
+    "sex": "F",
+    "phone": "555-0120-2390"
+   },
+   "collected_printed": "13 Feb 2026",
+   "reported_printed": "13 Feb 2026",
+   "collected_iso": "2026-02-13",
+   "results": [
+    {
+     "test_id": "creatinine",
+     "name": "Creatinine",
+     "value": "1.26",
+     "unit": "mg/dL",
+     "range": "",
+     "flag": ""
+    },
+    {
+     "test_id": "bun",
+     "name": "Blood Urea Nitrogen",
+     "value": "22",
+     "unit": "mg/dL",
+     "range": "",
+     "flag": ""
+    },
+    {
+     "test_id": "urea",
+     "name": "Urea",
+     "value": "57",
+     "unit": "mg/dL",
+     "range": "",
+     "flag": ""
+    },
+    {
+     "test_id": "egfr",
+     "name": "eGFR",
+     "value": "97",
+     "unit": "mL/min/1.73m2",
+     "range": "",
+     "flag": ""
+    },
+    {
+     "test_id": "uric_acid",
+     "name": "Uric Acid",
+     "value": "8.4",
+     "unit": "mg/dL",
+     "range": "",
+     "flag": ""
+    },
+    {
+     "test_id": "sodium",
+     "name": "Sodium",
+     "value": "148",
+     "unit": "mmol/L",
+     "range": "",
+     "flag": ""
+    },
+    {
+     "test_id": "potassium",
+     "name": "Potassium",
+     "value": "4.3",
+     "unit": "mmol/L",
+     "range": "",
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "file": "special_unusual_units.pdf",
+   "layout": 4,
+   "medium": "digital_pdf",
+   "special": "unusual_units",
+   "synthetic": true,
+   "panel": "lipid",
+   "title": "LIPID PROFILE",
+   "laboratory": "Example City Pathology Lab",
+   "patient": {
+    "name": "Bikram Testperson",
+    "id": "SYN-75097",
+    "age": 56,
+    "sex": "F",
+    "phone": "555-0191-1683"
+   },
+   "collected_printed": "19 Dec 2026",
+   "reported_printed": "19 Dec 2026",
+   "collected_iso": "2026-12-19",
+   "results": [
+    {
+     "test_id": "cholesterol_total",
+     "name": "Total Cholesterol",
+     "value": "5.42",
+     "unit": "mmol/L",
+     "range": "< 5.20",
+     "flag": "H"
+    },
+    {
+     "test_id": "hdl",
+     "name": "HDL Cholesterol",
+     "value": "1.31",
+     "unit": "mmol/L",
+     "range": "> 1.00",
+     "flag": ""
+    },
+    {
+     "test_id": "ldl",
+     "name": "LDL Cholesterol",
+     "value": "3.10",
+     "unit": "mmol/L",
+     "range": "< 3.40",
+     "flag": ""
+    },
+    {
+     "test_id": "triglycerides",
+     "name": "Triglycerides",
+     "value": "1.85",
+     "unit": "mmol/L",
+     "range": "< 1.70",
+     "flag": "H"
+    }
+   ]
+  },
+  {
+   "file": "special_incomplete.pdf",
+   "layout": 1,
+   "medium": "digital_pdf",
+   "special": "incomplete",
+   "synthetic": true,
+   "panel": "cbc",
+   "title": "COMPLETE BLOOD COUNT",
+   "laboratory": "Example City Pathology Lab",
+   "patient": {
+    "name": "Ines Fictional",
+    "id": "SYN-68584",
+    "age": 44,
+    "sex": "F",
+    "phone": "555-0140-9057"
+   },
+   "collected_printed": "23 Jan 2026",
+   "reported_printed": "23 Jan 2026",
+   "collected_iso": "2026-01-23",
+   "results": [
+    {
+     "test_id": "hemoglobin",
+     "name": "Hemoglobin",
+     "value": "",
+     "unit": "g/dL",
+     "range": "12.0 - 16.0",
+     "flag": ""
+    },
+    {
+     "test_id": "rbc",
+     "name": "RBC Count",
+     "value": "",
+     "unit": "x10^6/uL",
+     "range": "4.00 - 5.50",
+     "flag": ""
+    },
+    {
+     "test_id": "wbc",
+     "name": "WBC Count",
+     "value": "",
+     "unit": "x10^3/uL",
+     "range": "4.0 - 11.0",
+     "flag": ""
+    },
+    {
+     "test_id": "platelets",
+     "name": "Platelet Count",
+     "value": "333",
+     "unit": "x10^3/uL",
+     "range": "150 - 400",
+     "flag": ""
+    },
+    {
+     "test_id": "hematocrit",
+     "name": "Hematocrit",
+     "value": "47.1",
+     "unit": "%",
+     "range": "36.0 - 46.0",
+     "flag": "H"
+    },
+    {
+     "test_id": "mcv",
+     "name": "MCV",
+     "value": "86.8",
+     "unit": "fL",
+     "range": "80.0 - 100.0",
+     "flag": ""
+    },
+    {
+     "test_id": "mch",
+     "name": "MCH",
+     "value": "22.3",
+     "unit": "pg",
+     "range": "27.0 - 33.0",
+     "flag": "L"
+    },
+    {
+     "test_id": "mchc",
+     "name": "MCHC",
+     "value": "36.6",
+     "unit": "g/dL",
+     "range": "32.0 - 36.0",
+     "flag": "H"
+    },
+    {
+     "test_id": "neutrophils",
+     "name": "Neutrophils",
+     "value": "46",
+     "unit": "%",
+     "range": "40 - 75",
+     "flag": ""
+    },
+    {
+     "test_id": "lymphocytes",
+     "name": "Lymphocytes",
+     "value": "15",
+     "unit": "%",
+     "range": "20 - 45",
+     "flag": "L"
+    },
+    {
+     "test_id": "monocytes",
+     "name": "Monocytes",
+     "value": "14",
+     "unit": "%",
+     "range": "2 - 10",
+     "flag": "H"
+    },
+    {
+     "test_id": "eosinophils",
+     "name": "Eosinophils",
+     "value": "8",
+     "unit": "%",
+     "range": "1 - 6",
+     "flag": "H"
+    },
+    {
+     "test_id": null,
+     "name": "Zeta Index",
+     "value": "12.4",
+     "unit": "",
+     "range": "10.0 - 20.0",
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "file": "special_planted_errors.pdf",
+   "layout": 1,
+   "medium": "digital_pdf",
+   "special": "planted_errors",
+   "synthetic": true,
+   "panel": "cbc",
+   "title": "COMPLETE BLOOD COUNT",
+   "laboratory": "Fictional Hills Hospital Laboratory",
+   "patient": {
+    "name": "Farid Placeholder",
+    "id": "SYN-20528",
+    "age": 59,
+    "sex": "F",
+    "phone": "555-0138-4773"
+   },
+   "collected_printed": "27 Apr 2026",
+   "reported_printed": "27 Apr 2026",
+   "collected_iso": "2026-04-27",
+   "results": [
+    {
+     "test_id": "hemoglobin",
+     "name": "Hemoglobin",
+     "value": "10.2",
+     "unit": "g/dL",
+     "range": "12.0 - 16.0",
+     "flag": "L",
+     "printed": {
+      "value": "1O.2"
+     },
+     "planted": "letter_for_digit"
+    },
+    {
+     "test_id": "rbc",
+     "name": "RBC Count",
+     "value": "6.22",
+     "unit": "x10^6/uL",
+     "range": "4.00 - 5.50",
+     "flag": "H"
+    },
+    {
+     "test_id": "wbc",
+     "name": "WBC Count",
+     "value": "7.4",
+     "unit": "x10^3/uL",
+     "range": "4.0 - 11.0",
+     "flag": "",
+     "printed": {
+      "value": "740"
+     },
+     "planted": "lost_decimal_point"
+    },
+    {
+     "test_id": "platelets",
+     "name": "Platelet Count",
+     "value": "432",
+     "unit": "x10^3/uL",
+     "range": "150 - 400",
+     "flag": "H",
+     "printed": {
+      "value": "342"
+     },
+     "planted": "flag_disagrees"
+    },
+    {
+     "test_id": "hematocrit",
+     "name": "Hematocrit",
+     "value": "43.8",
+     "unit": "%",
+     "range": "36.0 - 46.0",
+     "flag": ""
+    },
+    {
+     "test_id": "mcv",
+     "name": "MCV",
+     "value": "96.2",
+     "unit": "fL",
+     "range": "80.0 - 100.0",
+     "flag": ""
+    },
+    {
+     "test_id": "mch",
+     "name": "MCH",
+     "value": "30.4",
+     "unit": "pg",
+     "range": "27.0 - 33.0",
+     "flag": ""
+    },
+    {
+     "test_id": "mchc",
+     "name": "MCHC",
+     "value": "33.6",
+     "unit": "g/dL",
+     "range": "32.0 - 36.0",
+     "flag": ""
+    },
+    {
+     "test_id": "neutrophils",
+     "name": "Neutrophils",
+     "value": "55",
+     "unit": "%",
+     "range": "40 - 75",
+     "flag": ""
+    },
+    {
+     "test_id": "lymphocytes",
+     "name": "Lymphocytes",
+     "value": "31",
+     "unit": "%",
+     "range": "20 - 45",
+     "flag": ""
+    },
+    {
+     "test_id": "monocytes",
+     "name": "Monocytes",
+     "value": "1",
+     "unit": "%",
+     "range": "2 - 10",
+     "flag": "L"
+    },
+    {
+     "test_id": "eosinophils",
+     "name": "Eosinophils",
+     "value": "2",
+     "unit": "%",
+     "range": "1 - 6",
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "file": "special_poor_scan.pdf",
+   "layout": 1,
+   "medium": "scanned_pdf",
+   "special": "poor_scan",
+   "synthetic": true,
+   "panel": "liver",
+   "title": "LIVER FUNCTION TEST",
+   "laboratory": "Example City Pathology Lab",
+   "patient": {
+    "name": "Bikram Fictional",
+    "id": "SYN-46320",
+    "age": 34,
+    "sex": "F",
+    "phone": "555-0181-8869"
+   },
+   "collected_printed": "2026-04-18",
+   "reported_printed": "2026-04-18",
+   "collected_iso": "2026-04-18",
+   "results": [
+    {
+     "test_id": "alt",
+     "name": "ALT (SGPT)",
+     "value": "34",
+     "unit": "U/L",
+     "range": "7 - 56",
+     "flag": ""
+    },
+    {
+     "test_id": "ast",
+     "name": "AST (SGOT)",
+     "value": "24",
+     "unit": "U/L",
+     "range": "10 - 40",
+     "flag": ""
+    },
+    {
+     "test_id": "alp",
+     "name": "Alkaline Phosphatase",
+     "value": "38",
+     "unit": "U/L",
+     "range": "44 - 147",
+     "flag": "L"
+    },
+    {
+     "test_id": "bilirubin_total",
+     "name": "Bilirubin, Total",
+     "value": "1.5",
+     "unit": "mg/dL",
+     "range": "0.1 - 1.2",
+     "flag": "H"
+    },
+    {
+     "test_id": "bilirubin_direct",
+     "name": "Bilirubin, Direct",
+     "value": "0.2",
+     "unit": "mg/dL",
+     "range": "0.0 - 0.3",
+     "flag": ""
+    },
+    {
+     "test_id": "albumin",
+     "name": "Serum Albumin",
+     "value": "4.3",
+     "unit": "g/dL",
+     "range": "3.5 - 5.0",
+     "flag": ""
+    },
+    {
+     "test_id": "total_protein",
+     "name": "Total Protein",
+     "value": "9.2",
+     "unit": "g/dL",
+     "range": "6.0 - 8.3",
+     "flag": "H"
+    }
+   ]
+  }
+ ]
+}

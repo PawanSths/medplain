@@ -1,0 +1,20 @@
+# Only the files named here reach the image. Reports, keys and .env never do.
+*
+!backend/requirements.txt
+!backend/constraints.txt
+!backend/alembic.ini
+!backend/alembic
+!backend/app
+!frontend/package.json
+!frontend/package-lock.json
+!frontend/tsconfig.json
+!frontend/vite.config.ts
+!frontend/playwright.config.ts
+!frontend/index.html
+!frontend/public
+!frontend/src
+!frontend/e2e/ports.ts
+!frontend/e2e/help.ts
+!frontend/e2e/*.spec.ts
+**/__pycache__
+**/*.tsbuildinfo

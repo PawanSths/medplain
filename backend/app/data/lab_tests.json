@@ -1,0 +1,809 @@
+{
+ "version": "2026.12.1",
+ "tests": [
+  {
+   "id": "hemoglobin",
+   "name": "Hemoglobin",
+   "aliases": [
+    "haemoglobin",
+    "hb",
+    "hgb",
+    "hemoglobin hb",
+    "haemoglobin hb",
+    "hemoglobin hgb"
+   ],
+   "panel": "cbc",
+   "loinc": "718-7",
+   "glossary_id": "hemoglobin",
+   "units": [
+    "g/dL",
+    "g/L"
+   ]
+  },
+  {
+   "id": "rbc",
+   "name": "Red blood cell count",
+   "aliases": [
+    "rbc",
+    "rbc count",
+    "red blood cells",
+    "total rbc count",
+    "red cell count",
+    "erythrocytes",
+    "erythrocyte count",
+    "red blood cell count rbc",
+    "total rbc"
+   ],
+   "panel": "cbc",
+   "loinc": "789-8",
+   "glossary_id": "red-blood-cell",
+   "units": [
+    "10^6/uL",
+    "10^12/L"
+   ]
+  },
+  {
+   "id": "wbc",
+   "name": "White blood cell count",
+   "aliases": [
+    "wbc",
+    "wbc count",
+    "white blood cells",
+    "total wbc count",
+    "tlc",
+    "total leucocyte count",
+    "total leukocyte count",
+    "leukocytes",
+    "leukocyte count",
+    "white cell count",
+    "white blood cell count wbc",
+    "total wbc"
+   ],
+   "panel": "cbc",
+   "loinc": "6690-2",
+   "glossary_id": "leukocytes",
+   "units": [
+    "10^3/uL",
+    "10^9/L",
+    "/uL"
+   ]
+  },
+  {
+   "id": "platelets",
+   "name": "Platelet count",
+   "aliases": [
+    "platelets",
+    "plt",
+    "platelet",
+    "platelets count",
+    "thrombocytes",
+    "platelet count plt"
+   ],
+   "panel": "cbc",
+   "loinc": "777-3",
+   "glossary_id": "platelets",
+   "units": [
+    "10^3/uL",
+    "10^9/L",
+    "/uL",
+    "10^5/uL"
+   ]
+  },
+  {
+   "id": "hematocrit",
+   "name": "Hematocrit",
+   "aliases": [
+    "haematocrit",
+    "hct",
+    "pcv",
+    "packed cell volume",
+    "hematocrit hct",
+    "hematocrit pcv",
+    "packed cell volume pcv",
+    "pcv hct"
+   ],
+   "panel": "cbc",
+   "loinc": "4544-3",
+   "glossary_id": "hematocrit",
+   "units": [
+    "%",
+    "L/L"
+   ]
+  },
+  {
+   "id": "mcv",
+   "name": "MCV",
+   "aliases": [
+    "mean corpuscular volume",
+    "mean cell volume",
+    "mcv mean corpuscular volume"
+   ],
+   "panel": "cbc",
+   "loinc": "787-2",
+   "glossary_id": "mcv",
+   "units": [
+    "fL"
+   ]
+  },
+  {
+   "id": "mch",
+   "name": "MCH",
+   "aliases": [
+    "mean corpuscular hemoglobin",
+    "mean corpuscular haemoglobin",
+    "mean cell hemoglobin",
+    "mean cell haemoglobin"
+   ],
+   "panel": "cbc",
+   "loinc": "785-6",
+   "glossary_id": "mch",
+   "units": [
+    "pg"
+   ]
+  },
+  {
+   "id": "mchc",
+   "name": "MCHC",
+   "aliases": [
+    "mean corpuscular hemoglobin concentration",
+    "mean corpuscular haemoglobin concentration",
+    "mean cell hemoglobin concentration"
+   ],
+   "panel": "cbc",
+   "loinc": "786-4",
+   "glossary_id": "mchc",
+   "units": [
+    "g/dL",
+    "g/L",
+    "%"
+   ]
+  },
+  {
+   "id": "rdw",
+   "name": "RDW",
+   "aliases": [
+    "red cell distribution width",
+    "rdw cv",
+    "rdwcv"
+   ],
+   "panel": "cbc",
+   "loinc": "788-0",
+   "glossary_id": "rdw",
+   "units": [
+    "%"
+   ]
+  },
+  {
+   "id": "mpv",
+   "name": "MPV",
+   "aliases": [
+    "mean platelet volume"
+   ],
+   "panel": "cbc",
+   "loinc": "32623-1",
+   "glossary_id": "mpv",
+   "units": [
+    "fL"
+   ]
+  },
+  {
+   "id": "neutrophils",
+   "name": "Neutrophils",
+   "aliases": [
+    "neutrophil",
+    "neut",
+    "polymorphs",
+    "segmented neutrophils",
+    "neutrophils percent"
+   ],
+   "panel": "cbc",
+   "loinc": "770-8",
+   "glossary_id": "neutrophils",
+   "units": [
+    "%"
+   ]
+  },
+  {
+   "id": "lymphocytes",
+   "name": "Lymphocytes",
+   "aliases": [
+    "lymphocyte",
+    "lymph",
+    "lymphs",
+    "lymphocytes percent"
+   ],
+   "panel": "cbc",
+   "loinc": "736-9",
+   "glossary_id": "lymphocytes",
+   "units": [
+    "%"
+   ]
+  },
+  {
+   "id": "monocytes",
+   "name": "Monocytes",
+   "aliases": [
+    "monocyte",
+    "mono",
+    "monocytes percent"
+   ],
+   "panel": "cbc",
+   "loinc": "5905-5",
+   "glossary_id": "monocytes",
+   "units": [
+    "%"
+   ]
+  },
+  {
+   "id": "eosinophils",
+   "name": "Eosinophils",
+   "aliases": [
+    "eosinophil",
+    "eos",
+    "eosinophils percent"
+   ],
+   "panel": "cbc",
+   "loinc": "713-8",
+   "glossary_id": "eosinophils",
+   "units": [
+    "%"
+   ]
+  },
+  {
+   "id": "basophils",
+   "name": "Basophils",
+   "aliases": [
+    "basophil",
+    "baso",
+    "basophils percent"
+   ],
+   "panel": "cbc",
+   "loinc": "706-2",
+   "glossary_id": "basophils",
+   "units": [
+    "%"
+   ]
+  },
+  {
+   "id": "esr",
+   "name": "ESR",
+   "aliases": [
+    "erythrocyte sedimentation rate",
+    "sed rate",
+    "esr westergren"
+   ],
+   "panel": "general",
+   "loinc": "30341-2",
+   "glossary_id": "esr",
+   "units": [
+    "mm/hr"
+   ]
+  },
+  {
+   "id": "glucose_fasting",
+   "name": "Fasting blood glucose",
+   "aliases": [
+    "fasting glucose",
+    "fbs",
+    "fbg",
+    "fasting blood sugar",
+    "glucose fasting",
+    "blood sugar fasting",
+    "blood glucose fasting",
+    "fasting plasma glucose",
+    "fpg",
+    "glucose fasting plasma",
+    "blood sugar f"
+   ],
+   "panel": "glucose",
+   "loinc": "1558-6",
+   "glossary_id": "glucose",
+   "units": [
+    "mg/dL",
+    "mmol/L"
+   ]
+  },
+  {
+   "id": "glucose_random",
+   "name": "Random blood glucose",
+   "aliases": [
+    "random glucose",
+    "rbs",
+    "random blood sugar",
+    "glucose random",
+    "blood sugar random",
+    "blood glucose random",
+    "glucose",
+    "blood glucose",
+    "blood sugar",
+    "blood sugar r"
+   ],
+   "panel": "glucose",
+   "loinc": "2345-7",
+   "glossary_id": "glucose",
+   "units": [
+    "mg/dL",
+    "mmol/L"
+   ]
+  },
+  {
+   "id": "glucose_pp",
+   "name": "Blood glucose after a meal",
+   "aliases": [
+    "ppbs",
+    "pp glucose",
+    "glucose pp",
+    "postprandial glucose",
+    "post prandial blood sugar",
+    "postprandial blood sugar",
+    "blood sugar pp",
+    "blood glucose post prandial",
+    "postprandial blood glucose",
+    "glucose 2 hr postprandial"
+   ],
+   "panel": "glucose",
+   "loinc": null,
+   "glossary_id": "glucose",
+   "units": [
+    "mg/dL",
+    "mmol/L"
+   ]
+  },
+  {
+   "id": "hba1c",
+   "name": "HbA1c",
+   "aliases": [
+    "a1c",
+    "hb a1c",
+    "hemoglobin a1c",
+    "haemoglobin a1c",
+    "glycated hemoglobin",
+    "glycated haemoglobin",
+    "glycosylated hemoglobin",
+    "glycosylated haemoglobin",
+    "hba1c glycated hemoglobin",
+    "glycosylated hemoglobin hba1c",
+    "glycated haemoglobin hba1c"
+   ],
+   "panel": "glucose",
+   "loinc": "4548-4",
+   "glossary_id": "hba1c",
+   "units": [
+    "%",
+    "mmol/mol"
+   ]
+  },
+  {
+   "id": "cholesterol_total",
+   "name": "Total cholesterol",
+   "aliases": [
+    "cholesterol",
+    "cholesterol total",
+    "serum cholesterol",
+    "s cholesterol",
+    "tc"
+   ],
+   "panel": "lipid",
+   "loinc": "2093-3",
+   "glossary_id": "cholesterol",
+   "units": [
+    "mg/dL",
+    "mmol/L"
+   ]
+  },
+  {
+   "id": "hdl",
+   "name": "HDL cholesterol",
+   "aliases": [
+    "hdl",
+    "hdl c",
+    "cholesterol hdl",
+    "hdl cholesterol direct",
+    "high density lipoprotein"
+   ],
+   "panel": "lipid",
+   "loinc": "2085-9",
+   "glossary_id": "hdl",
+   "units": [
+    "mg/dL",
+    "mmol/L"
+   ]
+  },
+  {
+   "id": "ldl",
+   "name": "LDL cholesterol",
+   "aliases": [
+    "ldl",
+    "ldl c",
+    "cholesterol ldl",
+    "ldl cholesterol calculated",
+    "ldl calculated",
+    "ldl cholesterol calc",
+    "low density lipoprotein",
+    "ldl cholesterol direct"
+   ],
+   "panel": "lipid",
+   "loinc": "13457-7",
+   "glossary_id": "ldl",
+   "units": [
+    "mg/dL",
+    "mmol/L"
+   ]
+  },
+  {
+   "id": "triglycerides",
+   "name": "Triglycerides",
+   "aliases": [
+    "triglyceride",
+    "tg",
+    "serum triglycerides",
+    "s triglycerides"
+   ],
+   "panel": "lipid",
+   "loinc": "2571-8",
+   "glossary_id": "triglycerides",
+   "units": [
+    "mg/dL",
+    "mmol/L"
+   ]
+  },
+  {
+   "id": "creatinine",
+   "name": "Creatinine",
+   "aliases": [
+    "serum creatinine",
+    "s creatinine",
+    "creatinine serum",
+    "creatinine blood"
+   ],
+   "panel": "kidney",
+   "loinc": "2160-0",
+   "glossary_id": "creatinine",
+   "units": [
+    "mg/dL",
+    "umol/L"
+   ]
+  },
+  {
+   "id": "bun",
+   "name": "Blood urea nitrogen",
+   "aliases": [
+    "bun",
+    "urea nitrogen",
+    "blood urea nitrogen bun"
+   ],
+   "panel": "kidney",
+   "loinc": "3094-0",
+   "glossary_id": "bun",
+   "units": [
+    "mg/dL",
+    "mmol/L"
+   ]
+  },
+  {
+   "id": "urea",
+   "name": "Urea",
+   "aliases": [
+    "blood urea",
+    "serum urea",
+    "s urea",
+    "urea serum"
+   ],
+   "panel": "kidney",
+   "loinc": null,
+   "glossary_id": "urea",
+   "units": [
+    "mg/dL",
+    "mmol/L"
+   ]
+  },
+  {
+   "id": "egfr",
+   "name": "eGFR",
+   "aliases": [
+    "estimated gfr",
+    "estimated glomerular filtration rate",
+    "gfr estimated",
+    "egfr ckd epi"
+   ],
+   "panel": "kidney",
+   "loinc": "98979-8",
+   "glossary_id": "egfr",
+   "units": [
+    "mL/min/1.73m2",
+    "mL/min"
+   ]
+  },
+  {
+   "id": "uric_acid",
+   "name": "Uric acid",
+   "aliases": [
+    "serum uric acid",
+    "s uric acid",
+    "uric acid serum"
+   ],
+   "panel": "kidney",
+   "loinc": "3084-1",
+   "glossary_id": "uric-acid",
+   "units": [
+    "mg/dL",
+    "umol/L"
+   ]
+  },
+  {
+   "id": "sodium",
+   "name": "Sodium",
+   "aliases": [
+    "na",
+    "serum sodium",
+    "sodium na",
+    "s sodium",
+    "sodium serum"
+   ],
+   "panel": "kidney",
+   "loinc": "2951-2",
+   "glossary_id": "sodium",
+   "units": [
+    "mmol/L",
+    "mEq/L"
+   ]
+  },
+  {
+   "id": "potassium",
+   "name": "Potassium",
+   "aliases": [
+    "k",
+    "serum potassium",
+    "potassium k",
+    "s potassium",
+    "potassium serum"
+   ],
+   "panel": "kidney",
+   "loinc": "2823-3",
+   "glossary_id": "potassium",
+   "units": [
+    "mmol/L",
+    "mEq/L"
+   ]
+  },
+  {
+   "id": "chloride",
+   "name": "Chloride",
+   "aliases": [
+    "cl",
+    "serum chloride",
+    "chloride cl",
+    "s chloride"
+   ],
+   "panel": "kidney",
+   "loinc": "2075-0",
+   "glossary_id": "chloride",
+   "units": [
+    "mmol/L",
+    "mEq/L"
+   ]
+  },
+  {
+   "id": "calcium",
+   "name": "Calcium",
+   "aliases": [
+    "ca",
+    "serum calcium",
+    "calcium total",
+    "total calcium",
+    "s calcium"
+   ],
+   "panel": "general",
+   "loinc": "17861-6",
+   "glossary_id": "calcium",
+   "units": [
+    "mg/dL",
+    "mmol/L"
+   ]
+  },
+  {
+   "id": "alt",
+   "name": "ALT",
+   "aliases": [
+    "sgpt",
+    "alanine transaminase",
+    "alanine aminotransferase",
+    "alt sgpt",
+    "sgpt alt",
+    "alanine aminotransferase alt"
+   ],
+   "panel": "liver",
+   "loinc": "1742-6",
+   "glossary_id": "alt",
+   "units": [
+    "U/L"
+   ]
+  },
+  {
+   "id": "ast",
+   "name": "AST",
+   "aliases": [
+    "sgot",
+    "aspartate aminotransferase",
+    "aspartate transaminase",
+    "ast sgot",
+    "sgot ast",
+    "aspartate aminotransferase ast"
+   ],
+   "panel": "liver",
+   "loinc": "1920-8",
+   "glossary_id": "ast",
+   "units": [
+    "U/L"
+   ]
+  },
+  {
+   "id": "alp",
+   "name": "ALP",
+   "aliases": [
+    "alkaline phosphatase",
+    "alk phos",
+    "alkaline phosphatase alp",
+    "alkaline phosphatase total"
+   ],
+   "panel": "liver",
+   "loinc": "6768-6",
+   "glossary_id": "alp",
+   "units": [
+    "U/L"
+   ]
+  },
+  {
+   "id": "ggt",
+   "name": "GGT",
+   "aliases": [
+    "gamma glutamyl transferase",
+    "gamma gt",
+    "ggtp",
+    "gamma glutamyl transferase ggt"
+   ],
+   "panel": "liver",
+   "loinc": "2324-2",
+   "glossary_id": "ggt",
+   "units": [
+    "U/L"
+   ]
+  },
+  {
+   "id": "bilirubin_total",
+   "name": "Total bilirubin",
+   "aliases": [
+    "bilirubin total",
+    "bilirubin",
+    "t bilirubin",
+    "serum bilirubin total",
+    "s bilirubin total"
+   ],
+   "panel": "liver",
+   "loinc": "1975-2",
+   "glossary_id": "bilirubin",
+   "units": [
+    "mg/dL",
+    "umol/L"
+   ]
+  },
+  {
+   "id": "bilirubin_direct",
+   "name": "Direct bilirubin",
+   "aliases": [
+    "bilirubin direct",
+    "conjugated bilirubin",
+    "bilirubin conjugated",
+    "d bilirubin"
+   ],
+   "panel": "liver",
+   "loinc": "1968-7",
+   "glossary_id": "direct-bilirubin",
+   "units": [
+    "mg/dL",
+    "umol/L"
+   ]
+  },
+  {
+   "id": "albumin",
+   "name": "Albumin",
+   "aliases": [
+    "serum albumin",
+    "s albumin",
+    "albumin serum"
+   ],
+   "panel": "liver",
+   "loinc": "1751-7",
+   "glossary_id": "albumin",
+   "units": [
+    "g/dL",
+    "g/L"
+   ]
+  },
+  {
+   "id": "total_protein",
+   "name": "Total protein",
+   "aliases": [
+    "protein total",
+    "serum total protein",
+    "total proteins"
+   ],
+   "panel": "liver",
+   "loinc": "2885-2",
+   "glossary_id": "total-protein",
+   "units": [
+    "g/dL",
+    "g/L"
+   ]
+  },
+  {
+   "id": "tsh",
+   "name": "TSH",
+   "aliases": [
+    "thyroid stimulating hormone",
+    "thyrotropin",
+    "thyroid stimulating hormone tsh",
+    "tsh ultrasensitive"
+   ],
+   "panel": "thyroid",
+   "loinc": "3016-3",
+   "glossary_id": "tsh",
+   "units": [
+    "uIU/mL",
+    "mIU/L"
+   ]
+  },
+  {
+   "id": "free_t4",
+   "name": "Free T4",
+   "aliases": [
+    "ft4",
+    "free thyroxine",
+    "t4 free",
+    "free thyroxine ft4",
+    "free t4 ft4"
+   ],
+   "panel": "thyroid",
+   "loinc": "3024-7",
+   "glossary_id": "free-t4",
+   "units": [
+    "ng/dL",
+    "pmol/L"
+   ]
+  },
+  {
+   "id": "free_t3",
+   "name": "Free T3",
+   "aliases": [
+    "ft3",
+    "free triiodothyronine",
+    "t3 free",
+    "free triiodothyronine ft3",
+    "free t3 ft3"
+   ],
+   "panel": "thyroid",
+   "loinc": "3051-0",
+   "glossary_id": "free-t3",
+   "units": [
+    "pg/mL",
+    "pmol/L"
+   ]
+  },
+  {
+   "id": "crp",
+   "name": "CRP",
+   "aliases": [
+    "c reactive protein",
+    "crp quantitative",
+    "c reactive protein crp"
+   ],
+   "panel": "general",
+   "loinc": "1988-5",
+   "glossary_id": "crp",
+   "units": [
+    "mg/L",
+    "mg/dL"
+   ]
+  }
+ ]
+}

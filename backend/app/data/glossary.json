@@ -1,0 +1,2787 @@
+{
+ "version": "2026.12.1",
+ "reviewed": "2026-12-25",
+ "terms": [
+  {
+   "id": "hemoglobin",
+   "term": "Hemoglobin",
+   "aliases": [
+    "haemoglobin",
+    "hb",
+    "hgb"
+   ],
+   "category": "blood",
+   "simple": "The iron-rich protein in red blood cells that carries oxygen around the body.",
+   "detail": "Hemoglobin picks up oxygen in the lungs and carries it to the rest of the body. Cells need that oxygen to make energy.",
+   "refers_to": "A protein inside red blood cells",
+   "why_used": "It gives information about how well blood can carry oxygen.",
+   "example": "A report may list \"Hemoglobin (Hb)\" to show how much of this protein is in the blood sample.",
+   "related": [
+    "red-blood-cell",
+    "hematocrit",
+    "anemia"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Hemoglobin Test",
+     "url": "https://medlineplus.gov/lab-tests/hemoglobin-test/"
+    }
+   ],
+   "ne": {
+    "term": "हेमोग्लोबिन",
+    "simple": "रातो रक्तकोषमा हुने, फलाम (आइरन) भएको प्रोटिन जसले शरीरभर अक्सिजन पुर्‍याउँछ।"
+   }
+  },
+  {
+   "id": "red-blood-cell",
+   "term": "Red blood cell",
+   "aliases": [
+    "red blood cells",
+    "erythrocyte",
+    "erythrocytes",
+    "rbc",
+    "red cells"
+   ],
+   "category": "blood",
+   "simple": "Blood cells that carry oxygen from the lungs to the rest of the body.",
+   "detail": "Red blood cells are made in the bone marrow, the spongy tissue inside large bones. They contain hemoglobin, which holds the oxygen.",
+   "refers_to": "A type of blood cell",
+   "why_used": "Counting them helps show how blood is carrying oxygen.",
+   "example": "\"RBC count\" on a report means the number of red blood cells in the sample.",
+   "related": [
+    "hemoglobin",
+    "hematocrit",
+    "mcv"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Red Blood Cell (RBC) Count",
+     "url": "https://medlineplus.gov/lab-tests/red-blood-cell-rbc-count/"
+    }
+   ],
+   "ne": {
+    "term": "रातो रक्तकोष",
+    "simple": "फोक्सोबाट शरीरका अन्य भागमा अक्सिजन पुर्‍याउने रक्तकोष।"
+   }
+  },
+  {
+   "id": "leukocytes",
+   "term": "Leukocytes",
+   "aliases": [
+    "leukocyte",
+    "white blood cell",
+    "white blood cells",
+    "wbc",
+    "leucocytes"
+   ],
+   "category": "blood",
+   "simple": "White blood cells. They are part of the immune system and help the body fight infection.",
+   "detail": "White blood cells are made in the bone marrow and are found in blood and lymph tissue. There are several types, and each has its own job.",
+   "refers_to": "White blood cells",
+   "why_used": "The number of white blood cells can change for many reasons, including infection.",
+   "example": "A report may say \"Leukocytes\" or \"WBC\". Both mean white blood cells.",
+   "related": [
+    "neutrophils",
+    "lymphocytes",
+    "blood-differential"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "White Blood Count (WBC)",
+     "url": "https://medlineplus.gov/lab-tests/white-blood-count-wbc/"
+    }
+   ],
+   "ne": {
+    "term": "सेतो रक्तकोष",
+    "simple": "शरीरको रोग प्रतिरोध प्रणालीको भाग; संक्रमणसँग लड्न मद्दत गर्ने रक्तकोष।"
+   }
+  },
+  {
+   "id": "platelets",
+   "term": "Platelets",
+   "aliases": [
+    "platelet",
+    "thrombocyte",
+    "thrombocytes",
+    "plt"
+   ],
+   "category": "blood",
+   "simple": "Small blood cells that help blood clot and stop bleeding.",
+   "detail": "Platelets form in the bone marrow. When you get hurt, they stick together to help make a clot.",
+   "refers_to": "Small blood cells used in clotting",
+   "why_used": "The platelet count is used when looking at bleeding or clotting.",
+   "example": "\"Platelet count\" on a report is the number of these small cells in the sample.",
+   "related": [
+    "blood-clot",
+    "mpv"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Platelet Tests",
+     "url": "https://medlineplus.gov/lab-tests/platelet-tests/"
+    }
+   ],
+   "ne": {
+    "term": "प्लेटलेट",
+    "simple": "रगत जम्न र रक्तस्राव रोक्न मद्दत गर्ने साना रक्तकोष।"
+   }
+  },
+  {
+   "id": "hematocrit",
+   "term": "Hematocrit",
+   "aliases": [
+    "haematocrit",
+    "hct",
+    "pcv",
+    "packed cell volume"
+   ],
+   "category": "blood",
+   "simple": "The percentage of the blood that is made up of red blood cells.",
+   "detail": "Blood is a mix of cells and liquid. Hematocrit shows how much of that mix is red blood cells.",
+   "refers_to": "A measurement of blood",
+   "why_used": "It is used with hemoglobin to describe red blood cells.",
+   "example": "A hematocrit written as a percentage tells what share of the blood is red blood cells.",
+   "related": [
+    "red-blood-cell",
+    "hemoglobin"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Hematocrit Test",
+     "url": "https://medlineplus.gov/lab-tests/hematocrit-test/"
+    }
+   ],
+   "ne": {
+    "term": "हेमाटोक्रिट",
+    "simple": "रगतमा रातो रक्तकोषले ओगटेको भाग (प्रतिशत)।"
+   }
+  },
+  {
+   "id": "mcv",
+   "term": "Mean corpuscular volume",
+   "aliases": [
+    "mcv"
+   ],
+   "category": "blood",
+   "simple": "The average size of the red blood cells.",
+   "detail": "MCV is part of a complete blood count. It tells whether red blood cells are, on average, smaller or larger than expected.",
+   "refers_to": "A measurement of red blood cell size",
+   "why_used": "Cell size gives clues when looking into red blood cell problems.",
+   "example": "\"MCV\" on a blood count report is about the size of red blood cells, not how many there are.",
+   "related": [
+    "red-blood-cell",
+    "mch",
+    "mchc"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "MCV (Mean Corpuscular Volume)",
+     "url": "https://medlineplus.gov/lab-tests/mcv-mean-corpuscular-volume/"
+    }
+   ],
+   "ne": {
+    "term": "एमसीभी",
+    "simple": "रातो रक्तकोषको औसत आकार।"
+   }
+  },
+  {
+   "id": "mch",
+   "term": "Mean corpuscular hemoglobin",
+   "aliases": [
+    "mch",
+    "mean corpuscular haemoglobin",
+    "mean cell hemoglobin"
+   ],
+   "category": "blood",
+   "simple": "The average amount of hemoglobin in one red blood cell.",
+   "detail": "MCH is one of the red blood cell indices, a group of measurements that describe red blood cells.",
+   "refers_to": "A measurement of red blood cells",
+   "why_used": "It is read together with other red blood cell measurements.",
+   "example": "A report may list MCH next to MCV and MCHC.",
+   "related": [
+    "hemoglobin",
+    "mcv",
+    "mchc"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Red Blood Cell (RBC) Indices",
+     "url": "https://medlineplus.gov/lab-tests/red-blood-cell-rbc-indices/"
+    }
+   ],
+   "ne": {
+    "term": "एमसीएच",
+    "simple": "एउटा रातो रक्तकोषमा हुने हेमोग्लोबिनको औसत मात्रा।"
+   }
+  },
+  {
+   "id": "mchc",
+   "term": "Mean corpuscular hemoglobin concentration",
+   "aliases": [
+    "mchc",
+    "mean corpuscular haemoglobin concentration"
+   ],
+   "category": "blood",
+   "simple": "How concentrated the hemoglobin is inside the red blood cells, on average.",
+   "detail": "MCHC compares the amount of hemoglobin with the size of the red blood cells.",
+   "refers_to": "A measurement of red blood cells",
+   "why_used": "It is read together with other red blood cell measurements.",
+   "example": "MCHC usually appears in the red blood cell part of a blood count.",
+   "related": [
+    "hemoglobin",
+    "mch",
+    "mcv"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Red Blood Cell (RBC) Indices",
+     "url": "https://medlineplus.gov/lab-tests/red-blood-cell-rbc-indices/"
+    }
+   ],
+   "ne": {
+    "term": "एमसीएचसी",
+    "simple": "रातो रक्तकोषभित्र हेमोग्लोबिन कति गाढा छ भन्ने औसत मापन।"
+   }
+  },
+  {
+   "id": "rdw",
+   "term": "Red cell distribution width",
+   "aliases": [
+    "rdw"
+   ],
+   "category": "blood",
+   "simple": "How much the red blood cells differ from each other in size.",
+   "detail": "If red blood cells are all about the same size, the RDW is lower. If sizes vary a lot, it is higher.",
+   "refers_to": "A measurement of red blood cells",
+   "why_used": "It is read together with other red blood cell measurements.",
+   "example": "RDW often appears near MCV on a blood count.",
+   "related": [
+    "mcv",
+    "red-blood-cell"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "RDW (Red Cell Distribution Width)",
+     "url": "https://medlineplus.gov/lab-tests/rdw-red-cell-distribution-width/"
+    }
+   ],
+   "ne": {
+    "term": "आरडीडब्लु",
+    "simple": "रातो रक्तकोषहरूको आकार एक-अर्कासँग कति फरक छ भन्ने मापन।"
+   }
+  },
+  {
+   "id": "mpv",
+   "term": "Mean platelet volume",
+   "aliases": [
+    "mpv"
+   ],
+   "category": "blood",
+   "simple": "The average size of the platelets.",
+   "detail": "Platelets are small cells that help blood clot. MPV describes their size, not their number.",
+   "refers_to": "A measurement of platelet size",
+   "why_used": "It is read together with the platelet count.",
+   "example": "MPV may appear next to the platelet count.",
+   "related": [
+    "platelets"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "MPV Blood Test",
+     "url": "https://medlineplus.gov/lab-tests/mpv-blood-test/"
+    }
+   ],
+   "ne": {
+    "term": "एमपीभी",
+    "simple": "प्लेटलेटको औसत आकार।"
+   }
+  },
+  {
+   "id": "blood-differential",
+   "term": "Blood differential",
+   "aliases": [
+    "differential count",
+    "differential",
+    "dlc",
+    "wbc differential"
+   ],
+   "category": "blood",
+   "simple": "A breakdown of the different types of white blood cells.",
+   "detail": "A differential shows how much of each white blood cell type is in the sample. Each type has a different job.",
+   "refers_to": "A blood test",
+   "why_used": "It gives more detail than the total white blood cell count.",
+   "example": "A report may list neutrophils, lymphocytes, monocytes, eosinophils and basophils under \"Differential count\".",
+   "related": [
+    "leukocytes",
+    "neutrophils",
+    "lymphocytes"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Blood Differential",
+     "url": "https://medlineplus.gov/lab-tests/blood-differential/"
+    }
+   ],
+   "ne": {
+    "term": "डिफरेन्सियल काउन्ट",
+    "simple": "विभिन्न प्रकारका सेतो रक्तकोषहरूको छुट्टाछुट्टै गणना।"
+   }
+  },
+  {
+   "id": "neutrophils",
+   "term": "Neutrophils",
+   "aliases": [
+    "neutrophil"
+   ],
+   "category": "blood",
+   "simple": "The most common type of white blood cell. They help fight infection.",
+   "detail": "Neutrophils are among the first cells to respond to germs.",
+   "refers_to": "A type of white blood cell",
+   "why_used": "They are counted as part of a blood differential.",
+   "example": "\"Neutrophils 60%\" means 60 out of every 100 white blood cells counted were neutrophils.",
+   "related": [
+    "leukocytes",
+    "blood-differential"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Blood Differential",
+     "url": "https://medlineplus.gov/lab-tests/blood-differential/"
+    }
+   ],
+   "ne": {
+    "term": "न्युट्रोफिल",
+    "simple": "संक्रमणसँग लड्न मद्दत गर्ने, सबैभन्दा धेरै पाइने सेतो रक्तकोष।"
+   }
+  },
+  {
+   "id": "lymphocytes",
+   "term": "Lymphocytes",
+   "aliases": [
+    "lymphocyte"
+   ],
+   "category": "blood",
+   "simple": "A type of white blood cell that helps the immune system recognize and fight germs.",
+   "detail": "There are two main types, called B cells and T cells.",
+   "refers_to": "A type of white blood cell",
+   "why_used": "They are counted as part of a blood differential.",
+   "example": "A report may list lymphocytes as a percentage of all white blood cells.",
+   "related": [
+    "leukocytes",
+    "blood-differential"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Blood Differential",
+     "url": "https://medlineplus.gov/lab-tests/blood-differential/"
+    }
+   ],
+   "ne": {
+    "term": "लिम्फोसाइट",
+    "simple": "कीटाणु चिन्न र लड्न मद्दत गर्ने सेतो रक्तकोष।"
+   }
+  },
+  {
+   "id": "monocytes",
+   "term": "Monocytes",
+   "aliases": [
+    "monocyte"
+   ],
+   "category": "blood",
+   "simple": "A type of white blood cell that helps remove germs and dead cells.",
+   "detail": "Monocytes are one of the types counted in a differential.",
+   "refers_to": "A type of white blood cell",
+   "why_used": "They are counted as part of a blood differential.",
+   "example": "A report may list monocytes as a small percentage.",
+   "related": [
+    "leukocytes",
+    "blood-differential"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Blood Differential",
+     "url": "https://medlineplus.gov/lab-tests/blood-differential/"
+    }
+   ],
+   "ne": {
+    "term": "मोनोसाइट",
+    "simple": "कीटाणु र मरेका कोष हटाउन मद्दत गर्ने सेतो रक्तकोष।"
+   }
+  },
+  {
+   "id": "eosinophils",
+   "term": "Eosinophils",
+   "aliases": [
+    "eosinophil"
+   ],
+   "category": "blood",
+   "simple": "A type of white blood cell involved in allergic reactions and in fighting parasites.",
+   "detail": "Eosinophils are one of the types counted in a differential.",
+   "refers_to": "A type of white blood cell",
+   "why_used": "They are counted as part of a blood differential.",
+   "example": "A report may list eosinophils as a small percentage.",
+   "related": [
+    "leukocytes",
+    "blood-differential"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Blood Differential",
+     "url": "https://medlineplus.gov/lab-tests/blood-differential/"
+    }
+   ],
+   "ne": {
+    "term": "इओसिनोफिल",
+    "simple": "एलर्जी र परजीवीसँग सम्बन्धित काम गर्ने सेतो रक्तकोष।"
+   }
+  },
+  {
+   "id": "basophils",
+   "term": "Basophils",
+   "aliases": [
+    "basophil"
+   ],
+   "category": "blood",
+   "simple": "A less common type of white blood cell that takes part in allergic reactions.",
+   "detail": "Basophils release substances during allergic reactions.",
+   "refers_to": "A type of white blood cell",
+   "why_used": "They are counted as part of a blood differential.",
+   "example": "Basophils are often the smallest number in a differential count.",
+   "related": [
+    "leukocytes",
+    "blood-differential"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Blood Differential",
+     "url": "https://medlineplus.gov/lab-tests/blood-differential/"
+    }
+   ],
+   "ne": {
+    "term": "बेसोफिल",
+    "simple": "एलर्जी प्रतिक्रियामा भाग लिने, कम पाइने सेतो रक्तकोष।"
+   }
+  },
+  {
+   "id": "complete-blood-count",
+   "term": "Complete blood count",
+   "aliases": [
+    "cbc",
+    "full blood count",
+    "fbc"
+   ],
+   "category": "blood",
+   "simple": "A group of blood tests that count and measure the different cells in the blood.",
+   "detail": "It covers red blood cells, white blood cells and platelets.",
+   "refers_to": "A group of blood tests",
+   "why_used": "It is a common test that gives a broad look at the blood cells.",
+   "example": "A page titled \"CBC\" lists several results, such as hemoglobin and platelets.",
+   "related": [
+    "hemoglobin",
+    "leukocytes",
+    "platelets"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Complete Blood Count (CBC)",
+     "url": "https://medlineplus.gov/lab-tests/complete-blood-count-cbc/"
+    }
+   ],
+   "ne": {
+    "term": "सम्पूर्ण रक्त गणना (सीबीसी)",
+    "simple": "रगतका विभिन्न कोषहरू गन्ने र मापन गर्ने परीक्षणहरूको समूह।"
+   }
+  },
+  {
+   "id": "esr",
+   "term": "Erythrocyte sedimentation rate",
+   "aliases": [
+    "esr",
+    "sed rate"
+   ],
+   "category": "blood",
+   "simple": "How quickly red blood cells settle to the bottom of a test tube.",
+   "detail": "Cells may settle faster when there is inflammation in the body. The test does not show where the inflammation is or what is causing it.",
+   "refers_to": "A blood test",
+   "why_used": "It is one sign used when looking for inflammation.",
+   "example": "ESR is often reported in millimeters per hour (mm/hr).",
+   "related": [
+    "inflammation",
+    "crp",
+    "red-blood-cell"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Erythrocyte Sedimentation Rate (ESR)",
+     "url": "https://medlineplus.gov/lab-tests/erythrocyte-sedimentation-rate-esr/"
+    }
+   ],
+   "ne": {
+    "term": "ईएसआर",
+    "simple": "रातो रक्तकोष परीक्षण नलीको पिँधमा कति छिटो बस्छन् भन्ने मापन।"
+   }
+  },
+  {
+   "id": "crp",
+   "term": "C-reactive protein",
+   "aliases": [
+    "crp",
+    "c reactive protein"
+   ],
+   "category": "blood",
+   "simple": "A protein the liver makes when there is inflammation in the body.",
+   "detail": "A CRP test measures how much of this protein is in the blood. It does not show the cause of inflammation.",
+   "refers_to": "A protein in the blood",
+   "why_used": "It is one sign used when looking for inflammation.",
+   "example": "A report may list CRP in mg/L.",
+   "related": [
+    "inflammation",
+    "esr"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "C-Reactive Protein (CRP) Test",
+     "url": "https://medlineplus.gov/lab-tests/c-reactive-protein-crp-test/"
+    }
+   ],
+   "ne": {
+    "term": "सी-रियाक्टिभ प्रोटिन",
+    "simple": "शरीरमा सुजन हुँदा कलेजोले बनाउने प्रोटिन।"
+   }
+  },
+  {
+   "id": "anemia",
+   "term": "Anemia",
+   "aliases": [
+    "anaemia",
+    "anaemic",
+    "anemic"
+   ],
+   "category": "blood",
+   "simple": "A condition where the blood does not carry enough oxygen to the rest of the body.",
+   "detail": "The most common cause is not having enough iron. There are other causes too.",
+   "refers_to": "A blood condition",
+   "why_used": "It names a finding that a health professional confirms with tests and other information.",
+   "example": "A doctor might write \"evaluate for anemia\", meaning they want to check for it.",
+   "related": [
+    "hemoglobin",
+    "red-blood-cell"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Anemia",
+     "url": "https://medlineplus.gov/anemia.html"
+    }
+   ],
+   "ne": {
+    "term": "रक्तअल्पता",
+    "simple": "रगतले शरीरलाई पर्याप्त अक्सिजन पुर्‍याउन नसक्ने अवस्था।"
+   }
+  },
+  {
+   "id": "blood-clot",
+   "term": "Blood clot",
+   "aliases": [
+    "blood clots",
+    "thrombus",
+    "thrombosis"
+   ],
+   "category": "blood",
+   "simple": "A mass that forms when parts of the blood stick together.",
+   "detail": "Clots stop bleeding after an injury. A clot can be a problem if it forms where it should not or does not dissolve.",
+   "refers_to": "A mass of blood",
+   "why_used": "It describes both normal healing and a possible problem in a blood vessel.",
+   "example": "\"No thrombus seen\" means no blood clot was seen.",
+   "related": [
+    "platelets"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Blood Clots",
+     "url": "https://medlineplus.gov/bloodclots.html"
+    }
+   ],
+   "ne": {
+    "term": "रगतको थेग्रो",
+    "simple": "रगतका भागहरू टाँसिएर बनेको डल्लो।"
+   }
+  },
+  {
+   "id": "sepsis",
+   "term": "Sepsis",
+   "aliases": [
+    "septic"
+   ],
+   "category": "blood",
+   "simple": "The body's extreme response to an infection. It is a medical emergency.",
+   "detail": "Sepsis can damage tissues and organs if it is not treated quickly.",
+   "refers_to": "A life-threatening emergency",
+   "why_used": "The word signals that urgent care is needed.",
+   "example": "A hospital note may say \"admitted with sepsis\".",
+   "related": [
+    "infection"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Sepsis",
+     "url": "https://medlineplus.gov/sepsis.html"
+    }
+   ],
+   "ne": {
+    "term": "सेप्सिस",
+    "simple": "संक्रमणप्रति शरीरको अत्यन्त कडा प्रतिक्रिया; यो आकस्मिक अवस्था हो।"
+   }
+  },
+  {
+   "id": "autoimmune-disease",
+   "term": "Autoimmune disease",
+   "aliases": [
+    "autoimmune",
+    "autoimmune diseases",
+    "autoimmune disorder"
+   ],
+   "category": "blood",
+   "simple": "A disease in which the immune system attacks the body's own healthy cells by mistake.",
+   "detail": "There are many types, and they can affect different parts of the body.",
+   "refers_to": "A group of diseases",
+   "why_used": "It describes the cause of a problem: the body's own defense system.",
+   "example": "\"An autoimmune cause was considered\" means doctors thought about this type of disease.",
+   "related": [
+    "rheumatoid-arthritis",
+    "inflammation"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Autoimmune Diseases",
+     "url": "https://medlineplus.gov/autoimmunediseases.html"
+    }
+   ],
+   "ne": {
+    "term": "अटोइम्युन रोग",
+    "simple": "रोग प्रतिरोध प्रणालीले गल्तीले आफ्नै स्वस्थ कोषलाई आक्रमण गर्ने रोग।"
+   }
+  },
+  {
+   "id": "glucose",
+   "term": "Glucose",
+   "aliases": [
+    "blood glucose",
+    "blood sugar"
+   ],
+   "category": "endocrine",
+   "simple": "The main type of sugar in the blood. It is the body's main source of energy.",
+   "detail": "Glucose comes from food. A hormone called insulin helps move it from the blood into cells.",
+   "refers_to": "A type of sugar",
+   "why_used": "Measuring it shows how much sugar is in the blood at the time of the test.",
+   "example": "\"Fasting glucose\" means the sample was taken after not eating for some time.",
+   "related": [
+    "insulin",
+    "hba1c",
+    "diabetes"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Blood Glucose Test",
+     "url": "https://medlineplus.gov/lab-tests/blood-glucose-test/"
+    }
+   ],
+   "ne": {
+    "term": "ग्लुकोज (रगतमा चिनी)",
+    "simple": "रगतमा हुने मुख्य चिनी; शरीरको मुख्य ऊर्जा स्रोत।"
+   }
+  },
+  {
+   "id": "hba1c",
+   "term": "Hemoglobin A1c",
+   "aliases": [
+    "hba1c",
+    "a1c",
+    "glycated hemoglobin",
+    "glycosylated hemoglobin",
+    "glycated haemoglobin"
+   ],
+   "category": "endocrine",
+   "simple": "A blood test that shows the average blood sugar level over the past two to three months.",
+   "detail": "Glucose sticks to hemoglobin. A1c measures how much hemoglobin has glucose attached.",
+   "refers_to": "A blood test",
+   "why_used": "It shows a longer-term picture than a single blood sugar test.",
+   "example": "HbA1c is often reported as a percentage.",
+   "related": [
+    "glucose",
+    "diabetes",
+    "hemoglobin"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Hemoglobin A1C (HbA1c) Test",
+     "url": "https://medlineplus.gov/lab-tests/hemoglobin-a1c-hba1c-test/"
+    }
+   ],
+   "ne": {
+    "term": "एचबीएवानसी",
+    "simple": "विगत दुई-तीन महिनाको रगतमा चिनीको औसत मात्रा देखाउने परीक्षण।"
+   }
+  },
+  {
+   "id": "insulin",
+   "term": "Insulin",
+   "aliases": [],
+   "category": "endocrine",
+   "simple": "A hormone that helps move sugar from the blood into the cells.",
+   "detail": "The cells use the sugar for energy.",
+   "refers_to": "A hormone",
+   "why_used": "It is important in understanding blood sugar and diabetes.",
+   "example": "\"Insulin resistance\" means the body does not respond to insulin as well as expected.",
+   "related": [
+    "glucose",
+    "diabetes"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Blood Glucose Test",
+     "url": "https://medlineplus.gov/lab-tests/blood-glucose-test/"
+    }
+   ],
+   "ne": {
+    "term": "इन्सुलिन",
+    "simple": "रगतको चिनीलाई कोषभित्र लैजान मद्दत गर्ने हर्मोन।"
+   }
+  },
+  {
+   "id": "diabetes",
+   "term": "Diabetes mellitus",
+   "aliases": [
+    "diabetes",
+    "diabetic"
+   ],
+   "category": "endocrine",
+   "simple": "A disease in which blood sugar levels are too high.",
+   "detail": "It happens when the body does not make enough insulin, does not make any, or does not use it well.",
+   "refers_to": "A long-term disease",
+   "why_used": "It is the medical name for the condition. A health professional makes the diagnosis.",
+   "example": "A family history section may list \"diabetes mellitus\".",
+   "related": [
+    "glucose",
+    "insulin",
+    "hba1c"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Diabetes",
+     "url": "https://medlineplus.gov/diabetes.html"
+    }
+   ],
+   "ne": {
+    "term": "मधुमेह",
+    "simple": "रगतमा चिनीको मात्रा धेरै हुने रोग।"
+   }
+  },
+  {
+   "id": "hyperglycemia",
+   "term": "Hyperglycemia",
+   "aliases": [
+    "hyperglycaemia"
+   ],
+   "category": "endocrine",
+   "simple": "High blood sugar.",
+   "detail": "\"Hyper\" means high and \"glyc\" refers to sugar.",
+   "refers_to": "A level of sugar in the blood",
+   "why_used": "It describes a measurement. It does not explain the cause by itself.",
+   "example": "\"Episodes of hyperglycemia\" means times when blood sugar was high.",
+   "related": [
+    "glucose",
+    "hypoglycemia",
+    "diabetes"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Hyperglycemia",
+     "url": "https://medlineplus.gov/hyperglycemia.html"
+    }
+   ],
+   "ne": {
+    "term": "हाइपरग्लाइसेमिया (रगतमा उच्च चिनी)",
+    "simple": "रगतमा चिनीको मात्रा बढी हुनु।"
+   }
+  },
+  {
+   "id": "hypoglycemia",
+   "term": "Hypoglycemia",
+   "aliases": [
+    "hypoglycaemia"
+   ],
+   "category": "endocrine",
+   "simple": "Low blood sugar.",
+   "detail": "\"Hypo\" means low and \"glyc\" refers to sugar.",
+   "refers_to": "A level of sugar in the blood",
+   "why_used": "It describes blood sugar that has dropped too low.",
+   "example": "\"Watch for signs of hypoglycemia\" means watch for signs of low blood sugar.",
+   "related": [
+    "glucose",
+    "hyperglycemia"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Hypoglycemia",
+     "url": "https://medlineplus.gov/hypoglycemia.html"
+    }
+   ],
+   "ne": {
+    "term": "हाइपोग्लाइसेमिया (रगतमा कम चिनी)",
+    "simple": "रगतमा चिनीको मात्रा कम हुनु।"
+   }
+  },
+  {
+   "id": "tsh",
+   "term": "Thyroid-stimulating hormone",
+   "aliases": [
+    "tsh",
+    "thyrotropin"
+   ],
+   "category": "endocrine",
+   "simple": "A hormone that tells the thyroid gland to make thyroid hormones.",
+   "detail": "TSH is made by the pituitary gland, a small gland at the base of the brain.",
+   "refers_to": "A hormone",
+   "why_used": "It is used to look at how the thyroid is working.",
+   "example": "A thyroid report often lists TSH first.",
+   "related": [
+    "thyroid",
+    "free-t4",
+    "free-t3"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "TSH (Thyroid-stimulating hormone) Test",
+     "url": "https://medlineplus.gov/lab-tests/tsh-thyroid-stimulating-hormone-test/"
+    }
+   ],
+   "ne": {
+    "term": "टीएसएच",
+    "simple": "थाइराइड ग्रन्थिलाई हर्मोन बनाउन संकेत दिने हर्मोन।"
+   }
+  },
+  {
+   "id": "free-t4",
+   "term": "Free T4",
+   "aliases": [
+    "free thyroxine",
+    "ft4",
+    "thyroxine",
+    "t4"
+   ],
+   "category": "endocrine",
+   "simple": "The part of the thyroid hormone thyroxine (T4) that is free for the body to use.",
+   "detail": "T4 is made by the thyroid gland. Most of it is attached to proteins in the blood. The rest is \"free\".",
+   "refers_to": "A thyroid hormone",
+   "why_used": "It is usually read together with TSH.",
+   "example": "\"FT4\" is a short way to write free T4.",
+   "related": [
+    "tsh",
+    "free-t3",
+    "thyroid"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Thyroxine (T4) Test",
+     "url": "https://medlineplus.gov/lab-tests/thyroxine-t4-test/"
+    }
+   ],
+   "ne": {
+    "term": "फ्री टी४",
+    "simple": "थाइराइडले बनाउने, शरीरले सिधै प्रयोग गर्न सक्ने टी४ हर्मोन।"
+   }
+  },
+  {
+   "id": "free-t3",
+   "term": "Free T3",
+   "aliases": [
+    "free triiodothyronine",
+    "ft3",
+    "triiodothyronine",
+    "t3"
+   ],
+   "category": "endocrine",
+   "simple": "The part of the thyroid hormone T3 that is free for the body to use.",
+   "detail": "T3 is one of the two main hormones linked to the thyroid gland.",
+   "refers_to": "A thyroid hormone",
+   "why_used": "It is usually read together with TSH and T4.",
+   "example": "\"FT3\" is a short way to write free T3.",
+   "related": [
+    "tsh",
+    "free-t4",
+    "thyroid"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Triiodothyronine (T3) Tests",
+     "url": "https://medlineplus.gov/lab-tests/triiodothyronine-t3-tests/"
+    }
+   ],
+   "ne": {
+    "term": "फ्री टी३",
+    "simple": "शरीरले सिधै प्रयोग गर्न सक्ने टी३ थाइराइड हर्मोन।"
+   }
+  },
+  {
+   "id": "thyroid",
+   "term": "Thyroid",
+   "aliases": [
+    "thyroid gland"
+   ],
+   "category": "endocrine",
+   "simple": "A small, butterfly-shaped gland in the front of the neck.",
+   "detail": "It makes hormones that control how the body uses energy.",
+   "refers_to": "A gland in the neck",
+   "why_used": "Many body functions are affected by thyroid hormones.",
+   "example": "\"Thyroid function tests\" check hormones linked to this gland.",
+   "related": [
+    "tsh",
+    "hypothyroidism",
+    "hyperthyroidism"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Thyroid Tests",
+     "url": "https://medlineplus.gov/thyroidtests.html"
+    }
+   ],
+   "ne": {
+    "term": "थाइराइड",
+    "simple": "घाँटीको अगाडि हुने, पुतली आकारको सानो ग्रन्थि।"
+   }
+  },
+  {
+   "id": "hypothyroidism",
+   "term": "Hypothyroidism",
+   "aliases": [
+    "underactive thyroid"
+   ],
+   "category": "endocrine",
+   "simple": "A condition where the thyroid gland does not make enough thyroid hormones.",
+   "detail": "It is also called underactive thyroid.",
+   "refers_to": "A thyroid condition",
+   "why_used": "A health professional makes this diagnosis using tests and other information.",
+   "example": "A history may say \"treated for hypothyroidism\".",
+   "related": [
+    "thyroid",
+    "tsh",
+    "hyperthyroidism"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Hypothyroidism",
+     "url": "https://medlineplus.gov/hypothyroidism.html"
+    }
+   ],
+   "ne": {
+    "term": "हाइपोथाइरोइडिज्म",
+    "simple": "थाइराइड ग्रन्थिले पर्याप्त हर्मोन नबनाउने अवस्था।"
+   }
+  },
+  {
+   "id": "hyperthyroidism",
+   "term": "Hyperthyroidism",
+   "aliases": [
+    "overactive thyroid"
+   ],
+   "category": "endocrine",
+   "simple": "A condition where the thyroid gland makes more hormones than the body needs.",
+   "detail": "It is also called overactive thyroid.",
+   "refers_to": "A thyroid condition",
+   "why_used": "A health professional makes this diagnosis using tests and other information.",
+   "example": "A history may say \"past hyperthyroidism\".",
+   "related": [
+    "thyroid",
+    "tsh",
+    "hypothyroidism"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Hyperthyroidism",
+     "url": "https://medlineplus.gov/hyperthyroidism.html"
+    }
+   ],
+   "ne": {
+    "term": "हाइपरथाइरोइडिज्म",
+    "simple": "थाइराइड ग्रन्थिले आवश्यकभन्दा बढी हर्मोन बनाउने अवस्था।"
+   }
+  },
+  {
+   "id": "cholesterol",
+   "term": "Cholesterol",
+   "aliases": [
+    "total cholesterol"
+   ],
+   "category": "cardiovascular",
+   "simple": "A waxy, fat-like substance found in the blood and in every cell.",
+   "detail": "The body needs some cholesterol. Too much of some types can build up in blood vessels.",
+   "refers_to": "A fat-like substance",
+   "why_used": "It is measured as part of a lipid profile.",
+   "example": "A lipid report lists total cholesterol along with HDL and LDL.",
+   "related": [
+    "hdl",
+    "ldl",
+    "triglycerides",
+    "atherosclerosis"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Cholesterol",
+     "url": "https://medlineplus.gov/cholesterol.html"
+    },
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Cholesterol Levels",
+     "url": "https://medlineplus.gov/lab-tests/cholesterol-levels/"
+    }
+   ],
+   "ne": {
+    "term": "कोलेस्ट्रोल",
+    "simple": "रगत र कोषहरूमा पाइने, मैनजस्तो चिल्लो पदार्थ।"
+   }
+  },
+  {
+   "id": "hdl",
+   "term": "HDL cholesterol",
+   "aliases": [
+    "hdl",
+    "high-density lipoprotein",
+    "high density lipoprotein"
+   ],
+   "category": "cardiovascular",
+   "simple": "A type of cholesterol often called \"good\" cholesterol.",
+   "detail": "HDL carries cholesterol from other parts of the body back to the liver, which removes it.",
+   "refers_to": "A type of cholesterol",
+   "why_used": "It is listed separately because it works differently from LDL.",
+   "example": "A lipid report may show \"HDL\" on its own line.",
+   "related": [
+    "cholesterol",
+    "ldl"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Cholesterol",
+     "url": "https://medlineplus.gov/cholesterol.html"
+    }
+   ],
+   "ne": {
+    "term": "एचडीएल कोलेस्ट्रोल",
+    "simple": "\"राम्रो\" भनिने कोलेस्ट्रोल; यसले कोलेस्ट्रोल कलेजोतर्फ फर्काउँछ।"
+   }
+  },
+  {
+   "id": "ldl",
+   "term": "LDL cholesterol",
+   "aliases": [
+    "ldl",
+    "low-density lipoprotein",
+    "low density lipoprotein"
+   ],
+   "category": "cardiovascular",
+   "simple": "A type of cholesterol often called \"bad\" cholesterol.",
+   "detail": "A high LDL level can lead to a buildup of plaque in the arteries.",
+   "refers_to": "A type of cholesterol",
+   "why_used": "It is listed separately because it works differently from HDL.",
+   "example": "LDL may be measured directly or worked out from other results.",
+   "related": [
+    "cholesterol",
+    "hdl",
+    "atherosclerosis"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Cholesterol",
+     "url": "https://medlineplus.gov/cholesterol.html"
+    }
+   ],
+   "ne": {
+    "term": "एलडीएल कोलेस्ट्रोल",
+    "simple": "\"खराब\" भनिने कोलेस्ट्रोल; धेरै भए धमनीमा जम्न सक्छ।"
+   }
+  },
+  {
+   "id": "triglycerides",
+   "term": "Triglycerides",
+   "aliases": [
+    "triglyceride",
+    "tg"
+   ],
+   "category": "cardiovascular",
+   "simple": "The most common type of fat in the body.",
+   "detail": "They come from foods and from extra calories the body stores.",
+   "refers_to": "A type of fat in the blood",
+   "why_used": "They are measured as part of a lipid profile.",
+   "example": "A report may list \"Triglycerides\" or \"TG\".",
+   "related": [
+    "cholesterol"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Triglycerides",
+     "url": "https://medlineplus.gov/triglycerides.html"
+    },
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Triglycerides Test",
+     "url": "https://medlineplus.gov/lab-tests/triglycerides-test/"
+    }
+   ],
+   "ne": {
+    "term": "ट्राइग्लिसराइड",
+    "simple": "शरीरमा सबैभन्दा धेरै पाइने एक प्रकारको बोसो।"
+   }
+  },
+  {
+   "id": "hypertension",
+   "term": "Hypertension",
+   "aliases": [
+    "high blood pressure",
+    "htn",
+    "hypertensive"
+   ],
+   "category": "cardiovascular",
+   "simple": "High blood pressure. The force of blood pushing against the artery walls stays too high.",
+   "detail": "High blood pressure usually has no symptoms, so it is found by measuring it.",
+   "refers_to": "A blood pressure condition",
+   "why_used": "It is the medical name for high blood pressure.",
+   "example": "\"History of hypertension\" means the person has had high blood pressure.",
+   "related": [
+    "systolic",
+    "diastolic",
+    "hypotension"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "High Blood Pressure",
+     "url": "https://medlineplus.gov/highbloodpressure.html"
+    }
+   ],
+   "ne": {
+    "term": "उच्च रक्तचाप",
+    "simple": "धमनीको भित्तामा रगतको दबाब लगातार धेरै हुने अवस्था।"
+   }
+  },
+  {
+   "id": "hypotension",
+   "term": "Hypotension",
+   "aliases": [
+    "low blood pressure"
+   ],
+   "category": "cardiovascular",
+   "simple": "Low blood pressure.",
+   "detail": "Some people have low blood pressure all the time without problems. For others it can cause dizziness.",
+   "refers_to": "A blood pressure level",
+   "why_used": "It is the medical name for low blood pressure.",
+   "example": "\"Postural hypotension\" means blood pressure drops when standing up.",
+   "related": [
+    "hypertension"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Low Blood Pressure",
+     "url": "https://medlineplus.gov/lowbloodpressure.html"
+    }
+   ],
+   "ne": {
+    "term": "न्यून रक्तचाप",
+    "simple": "रक्तचाप कम हुनु।"
+   }
+  },
+  {
+   "id": "systolic",
+   "term": "Systolic pressure",
+   "aliases": [
+    "systolic",
+    "systolic blood pressure"
+   ],
+   "category": "cardiovascular",
+   "simple": "The blood pressure when the heart beats. It is the first or top number.",
+   "detail": "When the heart beats, it pumps blood into the arteries and the pressure is highest.",
+   "refers_to": "Part of a blood pressure reading",
+   "why_used": "It is one of the two numbers used to describe blood pressure.",
+   "example": "In a reading written as 120/80, the systolic number is 120.",
+   "related": [
+    "diastolic",
+    "hypertension"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "High Blood Pressure",
+     "url": "https://medlineplus.gov/highbloodpressure.html"
+    }
+   ],
+   "ne": {
+    "term": "सिस्टोलिक रक्तचाप",
+    "simple": "मुटु धड्किँदाको रक्तचाप; पहिलो वा माथिल्लो अंक।"
+   }
+  },
+  {
+   "id": "diastolic",
+   "term": "Diastolic pressure",
+   "aliases": [
+    "diastolic",
+    "diastolic blood pressure"
+   ],
+   "category": "cardiovascular",
+   "simple": "The blood pressure when the heart rests between beats. It is the second or bottom number.",
+   "detail": "Between beats the heart is at rest and the pressure falls.",
+   "refers_to": "Part of a blood pressure reading",
+   "why_used": "It is one of the two numbers used to describe blood pressure.",
+   "example": "In a reading written as 120/80, the diastolic number is 80.",
+   "related": [
+    "systolic",
+    "hypertension"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "High Blood Pressure",
+     "url": "https://medlineplus.gov/highbloodpressure.html"
+    }
+   ],
+   "ne": {
+    "term": "डायस्टोलिक रक्तचाप",
+    "simple": "दुई धड्कनबीच मुटु आराम गर्दाको रक्तचाप; दोस्रो वा तल्लो अंक।"
+   }
+  },
+  {
+   "id": "myocardial-infarction",
+   "term": "Myocardial infarction",
+   "aliases": [
+    "heart attack",
+    "acute myocardial infarction",
+    "ami"
+   ],
+   "category": "cardiovascular",
+   "simple": "The medical name for a heart attack. Blood flow to part of the heart muscle suddenly becomes blocked.",
+   "detail": "Without blood, the heart muscle cannot get oxygen and can be damaged. A heart attack is an emergency.",
+   "refers_to": "A type of heart disease",
+   "why_used": "It is the exact medical term used in records and test reports.",
+   "example": "\"Previous myocardial infarction\" means the person had a heart attack in the past.",
+   "related": [
+    "coronary-artery-disease",
+    "atherosclerosis"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Heart Attack",
+     "url": "https://medlineplus.gov/heartattack.html"
+    }
+   ],
+   "ne": {
+    "term": "हृदयाघात",
+    "simple": "मुटुको मांसपेशीको भागमा रगतको बहाव अचानक रोकिने अवस्था (हर्ट अट्याक)।"
+   }
+  },
+  {
+   "id": "heart-failure",
+   "term": "Heart failure",
+   "aliases": [
+    "cardiac failure",
+    "congestive heart failure",
+    "chf"
+   ],
+   "category": "cardiovascular",
+   "simple": "The heart cannot pump enough blood to meet the body's needs.",
+   "detail": "It does not mean the heart has stopped or is about to stop.",
+   "refers_to": "A heart condition",
+   "why_used": "It describes how well the heart is pumping.",
+   "example": "\"Chronic heart failure\" means it has lasted a long time.",
+   "related": [
+    "edema"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Heart Failure",
+     "url": "https://medlineplus.gov/heartfailure.html"
+    }
+   ],
+   "ne": {
+    "term": "हृदय विफलता (हार्ट फेलियर)",
+    "simple": "मुटुले शरीरलाई चाहिने जति रगत पम्प गर्न नसक्ने अवस्था।"
+   }
+  },
+  {
+   "id": "arrhythmia",
+   "term": "Arrhythmia",
+   "aliases": [
+    "arrhythmias",
+    "dysrhythmia"
+   ],
+   "category": "cardiovascular",
+   "simple": "A problem with the speed or rhythm of the heartbeat.",
+   "detail": "The heart may beat too fast, too slowly or in an uneven pattern.",
+   "refers_to": "A heartbeat problem",
+   "why_used": "It covers many kinds of heartbeat changes.",
+   "example": "\"No arrhythmia noted\" means no heartbeat rhythm problem was seen.",
+   "related": [
+    "heart-failure"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Arrhythmia",
+     "url": "https://medlineplus.gov/arrhythmia.html"
+    }
+   ],
+   "ne": {
+    "term": "मुटुको अनियमित धड्कन",
+    "simple": "मुटुको धड्कनको गति वा तालमा हुने समस्या।"
+   }
+  },
+  {
+   "id": "atherosclerosis",
+   "term": "Atherosclerosis",
+   "aliases": [
+    "arteriosclerosis"
+   ],
+   "category": "cardiovascular",
+   "simple": "A buildup of a sticky substance called plaque inside the arteries.",
+   "detail": "Over time plaque can harden and narrow the arteries, which limits blood flow.",
+   "refers_to": "A blood vessel condition",
+   "why_used": "It explains why some arteries become narrow.",
+   "example": "A scan may mention \"atherosclerotic changes\".",
+   "related": [
+    "cholesterol",
+    "coronary-artery-disease"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Atherosclerosis",
+     "url": "https://medlineplus.gov/atherosclerosis.html"
+    }
+   ],
+   "ne": {
+    "term": "एथेरोस्क्लेरोसिस",
+    "simple": "धमनीभित्र चिल्लो पदार्थ (प्लाक) जम्ने अवस्था।"
+   }
+  },
+  {
+   "id": "coronary-artery-disease",
+   "term": "Coronary artery disease",
+   "aliases": [
+    "cad",
+    "coronary heart disease"
+   ],
+   "category": "cardiovascular",
+   "simple": "A disease of the blood vessels that bring blood to the heart muscle.",
+   "detail": "The arteries become hard and narrow because of plaque.",
+   "refers_to": "A heart disease",
+   "why_used": "It is a common type of heart disease.",
+   "example": "\"CAD\" in a medical history stands for coronary artery disease.",
+   "related": [
+    "atherosclerosis",
+    "myocardial-infarction"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Coronary Artery Disease",
+     "url": "https://medlineplus.gov/coronaryarterydisease.html"
+    }
+   ],
+   "ne": {
+    "term": "कोरोनरी धमनी रोग",
+    "simple": "मुटुलाई रगत पुर्‍याउने रक्तनलीहरूको रोग।"
+   }
+  },
+  {
+   "id": "asthma",
+   "term": "Asthma",
+   "aliases": [],
+   "category": "respiratory",
+   "simple": "A long-term lung disease that affects the airways.",
+   "detail": "The airways can become swollen and narrow. This can cause wheezing, coughing and a tight chest.",
+   "refers_to": "A lung disease",
+   "why_used": "It names a specific, common airway condition.",
+   "example": "A record may say \"asthma, well controlled\".",
+   "related": [
+    "dyspnea",
+    "copd"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Asthma",
+     "url": "https://medlineplus.gov/asthma.html"
+    }
+   ],
+   "ne": {
+    "term": "दम",
+    "simple": "श्वासनली सुन्निने र साँघुरिने दीर्घकालीन फोक्सोको रोग।"
+   }
+  },
+  {
+   "id": "copd",
+   "term": "Chronic obstructive pulmonary disease",
+   "aliases": [
+    "copd"
+   ],
+   "category": "respiratory",
+   "simple": "A group of lung diseases that make it hard to breathe and get worse over time.",
+   "detail": "The two main types are emphysema and chronic bronchitis.",
+   "refers_to": "A group of lung diseases",
+   "why_used": "The short form COPD is common in medical records.",
+   "example": "\"COPD\" in a history means this group of lung diseases.",
+   "related": [
+    "dyspnea",
+    "asthma",
+    "bronchitis"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "COPD",
+     "url": "https://medlineplus.gov/copd.html"
+    }
+   ],
+   "ne": {
+    "term": "सीओपीडी (दीर्घ श्वासरोग)",
+    "simple": "सास फेर्न गाह्रो बनाउने र समयसँगै बढ्दै जाने फोक्सोका रोगहरू।"
+   }
+  },
+  {
+   "id": "pneumonia",
+   "term": "Pneumonia",
+   "aliases": [],
+   "category": "respiratory",
+   "simple": "An infection in one or both lungs.",
+   "detail": "The air sacs of the lungs fill with fluid or pus. It can be mild or severe.",
+   "refers_to": "A lung infection",
+   "why_used": "It names an infection in the lungs, not just the throat or nose.",
+   "example": "A chest X-ray report may say \"no sign of pneumonia\".",
+   "related": [
+    "infection",
+    "dyspnea"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Pneumonia",
+     "url": "https://medlineplus.gov/pneumonia.html"
+    }
+   ],
+   "ne": {
+    "term": "निमोनिया",
+    "simple": "एक वा दुवै फोक्सोमा हुने संक्रमण।"
+   }
+  },
+  {
+   "id": "bronchitis",
+   "term": "Bronchitis",
+   "aliases": [
+    "acute bronchitis"
+   ],
+   "category": "respiratory",
+   "simple": "Swelling of the airways that carry air to the lungs.",
+   "detail": "It causes a cough that often brings up mucus.",
+   "refers_to": "An airway condition",
+   "why_used": "It tells which part of the breathing system is affected.",
+   "example": "\"Acute bronchitis\" means it started recently.",
+   "related": [
+    "copd",
+    "inflammation"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Acute Bronchitis",
+     "url": "https://medlineplus.gov/acutebronchitis.html"
+    }
+   ],
+   "ne": {
+    "term": "ब्रोंकाइटिस",
+    "simple": "फोक्सोमा हावा लैजाने नलीहरू सुन्निने अवस्था।"
+   }
+  },
+  {
+   "id": "dyspnea",
+   "term": "Dyspnea",
+   "aliases": [
+    "dyspnoea",
+    "shortness of breath"
+   ],
+   "category": "respiratory",
+   "simple": "Shortness of breath. It feels hard or uncomfortable to breathe.",
+   "detail": "It is a symptom, which means something a person feels. It has many possible causes.",
+   "refers_to": "A symptom",
+   "why_used": "It is a short medical word for breathing difficulty.",
+   "example": "\"Dyspnea on exertion\" means shortness of breath during activity.",
+   "related": [
+    "asthma",
+    "copd"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Breathing Problems",
+     "url": "https://medlineplus.gov/breathingproblems.html"
+    }
+   ],
+   "ne": {
+    "term": "सास फेर्न गाह्रो",
+    "simple": "सास फेर्न कठिन वा असजिलो हुने लक्षण।"
+   }
+  },
+  {
+   "id": "tuberculosis",
+   "term": "Tuberculosis",
+   "aliases": [
+    "tb"
+   ],
+   "category": "respiratory",
+   "simple": "A disease caused by bacteria that usually affects the lungs.",
+   "detail": "It can also affect other parts of the body. Not everyone who is infected becomes sick.",
+   "refers_to": "An infectious disease",
+   "why_used": "It names the specific bacteria-caused disease.",
+   "example": "\"Screened for TB\" means checked for tuberculosis.",
+   "related": [
+    "infection"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Tuberculosis",
+     "url": "https://medlineplus.gov/tuberculosis.html"
+    }
+   ],
+   "ne": {
+    "term": "क्षयरोग",
+    "simple": "प्रायः फोक्सोमा लाग्ने, ब्याक्टेरियाबाट हुने रोग।"
+   }
+  },
+  {
+   "id": "bilirubin",
+   "term": "Bilirubin",
+   "aliases": [
+    "total bilirubin"
+   ],
+   "category": "digestive",
+   "simple": "A yellowish substance made when the body breaks down old red blood cells.",
+   "detail": "It is found in bile, a fluid the liver makes to help digest food.",
+   "refers_to": "A substance in blood and bile",
+   "why_used": "It is measured to help look at the liver and red blood cells.",
+   "example": "A liver report may list total and direct bilirubin.",
+   "related": [
+    "jaundice",
+    "liver-function-tests"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Bilirubin Blood Test",
+     "url": "https://medlineplus.gov/lab-tests/bilirubin-blood-test/"
+    }
+   ],
+   "ne": {
+    "term": "बिलिरुबिन",
+    "simple": "पुराना रातो रक्तकोष टुक्रिँदा बन्ने पहेँलो पदार्थ।"
+   }
+  },
+  {
+   "id": "direct-bilirubin",
+   "term": "Direct bilirubin",
+   "aliases": [
+    "conjugated bilirubin"
+   ],
+   "category": "digestive",
+   "simple": "The part of bilirubin that has already been processed by the liver.",
+   "detail": "Reports sometimes separate bilirubin into direct (processed) and indirect (not yet processed).",
+   "refers_to": "A type of bilirubin",
+   "why_used": "Separating the two types gives more detail than the total alone.",
+   "example": "\"Bilirubin, direct\" on a report is this measurement.",
+   "related": [
+    "bilirubin"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Bilirubin Blood Test",
+     "url": "https://medlineplus.gov/lab-tests/bilirubin-blood-test/"
+    }
+   ],
+   "ne": {
+    "term": "डाइरेक्ट बिलिरुबिन",
+    "simple": "कलेजोले प्रशोधन गरिसकेको बिलिरुबिनको भाग।"
+   }
+  },
+  {
+   "id": "alt",
+   "term": "Alanine transaminase",
+   "aliases": [
+    "alt",
+    "alanine aminotransferase",
+    "sgpt"
+   ],
+   "category": "digestive",
+   "simple": "An enzyme found mainly in the liver.",
+   "detail": "An enzyme is a protein that speeds up chemical reactions. When liver cells are damaged, they can release ALT into the blood.",
+   "refers_to": "A liver enzyme",
+   "why_used": "It is one of the tests used to look at the liver.",
+   "example": "Some reports call this test SGPT.",
+   "related": [
+    "ast",
+    "liver-function-tests",
+    "enzyme"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "ALT Blood Test",
+     "url": "https://medlineplus.gov/lab-tests/alt-blood-test/"
+    }
+   ],
+   "ne": {
+    "term": "एएलटी",
+    "simple": "मुख्यतः कलेजोमा पाइने इन्जाइम।"
+   }
+  },
+  {
+   "id": "ast",
+   "term": "Aspartate aminotransferase",
+   "aliases": [
+    "ast",
+    "aspartate transaminase",
+    "sgot"
+   ],
+   "category": "digestive",
+   "simple": "An enzyme found mainly in the liver, and also in muscles and other organs.",
+   "detail": "Damaged cells can release AST into the blood.",
+   "refers_to": "An enzyme",
+   "why_used": "It is often read together with ALT.",
+   "example": "Some reports call this test SGOT.",
+   "related": [
+    "alt",
+    "liver-function-tests",
+    "enzyme"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "AST Test",
+     "url": "https://medlineplus.gov/lab-tests/ast-test/"
+    }
+   ],
+   "ne": {
+    "term": "एएसटी",
+    "simple": "मुख्यतः कलेजो, र मांसपेशी लगायत अन्य अंगमा पनि पाइने इन्जाइम।"
+   }
+  },
+  {
+   "id": "alp",
+   "term": "Alkaline phosphatase",
+   "aliases": [
+    "alp",
+    "alk phos"
+   ],
+   "category": "digestive",
+   "simple": "An enzyme found in all body tissues, with higher amounts in the liver, bones and some other organs.",
+   "detail": "Because it comes from more than one place, other tests help show where it is coming from.",
+   "refers_to": "An enzyme",
+   "why_used": "It is used to help look at the liver and bones.",
+   "example": "A liver panel usually includes ALP.",
+   "related": [
+    "liver-function-tests",
+    "enzyme"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Alkaline Phosphatase",
+     "url": "https://medlineplus.gov/lab-tests/alkaline-phosphatase/"
+    }
+   ],
+   "ne": {
+    "term": "अल्कलाइन फस्फाटेज",
+    "simple": "शरीरका सबै तन्तुमा, विशेषगरी कलेजो र हाडमा बढी पाइने इन्जाइम।"
+   }
+  },
+  {
+   "id": "ggt",
+   "term": "Gamma-glutamyl transferase",
+   "aliases": [
+    "ggt",
+    "gamma gt"
+   ],
+   "category": "digestive",
+   "simple": "An enzyme found mainly in the liver.",
+   "detail": "When the liver is damaged, GGT may leak into the blood.",
+   "refers_to": "An enzyme",
+   "why_used": "It is used with other liver tests.",
+   "example": "GGT may appear on an extended liver panel.",
+   "related": [
+    "alp",
+    "liver-function-tests",
+    "enzyme"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Gamma-glutamyl Transferase (GGT) Test",
+     "url": "https://medlineplus.gov/lab-tests/gamma-glutamyl-transferase-ggt-test/"
+    }
+   ],
+   "ne": {
+    "term": "जीजीटी",
+    "simple": "मुख्यतः कलेजोमा पाइने इन्जाइम।"
+   }
+  },
+  {
+   "id": "albumin",
+   "term": "Albumin",
+   "aliases": [],
+   "category": "digestive",
+   "simple": "A protein made by the liver.",
+   "detail": "It helps keep fluid in the bloodstream and carries substances around the body.",
+   "refers_to": "A protein in the blood",
+   "why_used": "It is used to help look at the liver, kidneys and nutrition.",
+   "example": "Albumin is often listed next to total protein.",
+   "related": [
+    "total-protein",
+    "liver-function-tests"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Albumin Blood Test",
+     "url": "https://medlineplus.gov/lab-tests/albumin-blood-test/"
+    }
+   ],
+   "ne": {
+    "term": "एल्बुमिन",
+    "simple": "कलेजोले बनाउने प्रोटिन।"
+   }
+  },
+  {
+   "id": "total-protein",
+   "term": "Total protein",
+   "aliases": [
+    "serum total protein"
+   ],
+   "category": "digestive",
+   "simple": "The total amount of protein in the blood.",
+   "detail": "It mainly includes two groups of proteins, albumin and globulins.",
+   "refers_to": "A measurement of blood proteins",
+   "why_used": "It is part of many general blood panels.",
+   "example": "A report may list total protein, then albumin and globulin.",
+   "related": [
+    "albumin"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Total Protein and Albumin/Globulin (A/G) Ratio",
+     "url": "https://medlineplus.gov/lab-tests/total-protein-and-albumin-globulin-a-g-ratio/"
+    }
+   ],
+   "ne": {
+    "term": "कुल प्रोटिन",
+    "simple": "रगतमा भएको प्रोटिनको कुल मात्रा।"
+   }
+  },
+  {
+   "id": "liver-function-tests",
+   "term": "Liver function tests",
+   "aliases": [
+    "lft",
+    "lfts",
+    "liver panel"
+   ],
+   "category": "digestive",
+   "simple": "A group of blood tests that measure substances made or handled by the liver.",
+   "detail": "They usually include ALT, AST, ALP, bilirubin and albumin.",
+   "refers_to": "A group of blood tests",
+   "why_used": "Several results together give more information than one alone.",
+   "example": "A page titled \"LFT\" is a liver function test report.",
+   "related": [
+    "alt",
+    "ast",
+    "bilirubin",
+    "albumin"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Liver Function Tests",
+     "url": "https://medlineplus.gov/lab-tests/liver-function-tests/"
+    }
+   ],
+   "ne": {
+    "term": "कलेजो कार्य परीक्षण",
+    "simple": "कलेजोले बनाउने वा प्रशोधन गर्ने पदार्थ मापन गर्ने परीक्षणहरू।"
+   }
+  },
+  {
+   "id": "jaundice",
+   "term": "Jaundice",
+   "aliases": [
+    "icterus"
+   ],
+   "category": "digestive",
+   "simple": "Yellowing of the skin and the whites of the eyes.",
+   "detail": "It is caused by too much bilirubin in the body.",
+   "refers_to": "A visible sign",
+   "why_used": "It describes something a health professional can see.",
+   "example": "\"No icterus\" means no yellowing was seen.",
+   "related": [
+    "bilirubin"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Jaundice",
+     "url": "https://medlineplus.gov/jaundice.html"
+    }
+   ],
+   "ne": {
+    "term": "कमलपित्त (जन्डिस)",
+    "simple": "छाला र आँखाको सेतो भाग पहेँलो हुनु।"
+   }
+  },
+  {
+   "id": "hepatitis",
+   "term": "Hepatitis",
+   "aliases": [],
+   "category": "digestive",
+   "simple": "Inflammation (swelling) of the liver.",
+   "detail": "It is often caused by a virus, but there are other causes.",
+   "refers_to": "A liver condition",
+   "why_used": "\"Hepat\" means liver and \"itis\" means inflammation.",
+   "example": "\"Hepatitis B vaccine\" protects against one virus that causes it.",
+   "related": [
+    "inflammation",
+    "cirrhosis"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Hepatitis",
+     "url": "https://medlineplus.gov/hepatitis.html"
+    }
+   ],
+   "ne": {
+    "term": "हेपाटाइटिस",
+    "simple": "कलेजो सुन्निने अवस्था।"
+   }
+  },
+  {
+   "id": "cirrhosis",
+   "term": "Cirrhosis",
+   "aliases": [],
+   "category": "digestive",
+   "simple": "Scarring of the liver.",
+   "detail": "Scar tissue cannot do the work that healthy liver tissue does.",
+   "refers_to": "A liver condition",
+   "why_used": "It describes long-term damage to the liver.",
+   "example": "A scan may be done to \"look for cirrhosis\".",
+   "related": [
+    "hepatitis"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Cirrhosis",
+     "url": "https://medlineplus.gov/cirrhosis.html"
+    }
+   ],
+   "ne": {
+    "term": "सिरोसिस",
+    "simple": "कलेजोमा दाग (स्कार) बस्ने अवस्था।"
+   }
+  },
+  {
+   "id": "gerd",
+   "term": "Gastroesophageal reflux disease",
+   "aliases": [
+    "gerd",
+    "acid reflux"
+   ],
+   "category": "digestive",
+   "simple": "A condition where stomach contents often come back up into the food pipe.",
+   "detail": "It can cause a burning feeling called heartburn.",
+   "refers_to": "A digestive condition",
+   "why_used": "The short form GERD is common in medical records.",
+   "example": "\"Symptoms of GERD\" often means frequent heartburn.",
+   "related": [],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "GERD",
+     "url": "https://medlineplus.gov/gerd.html"
+    }
+   ],
+   "ne": {
+    "term": "जीईआरडी (अम्ल रिफ्लक्स)",
+    "simple": "पेटको अम्ल बारम्बार खानानलीतिर फर्किने अवस्था।"
+   }
+  },
+  {
+   "id": "creatinine",
+   "term": "Creatinine",
+   "aliases": [
+    "serum creatinine"
+   ],
+   "category": "renal",
+   "simple": "A normal waste product made when the body uses its muscles.",
+   "detail": "Healthy kidneys filter creatinine out of the blood and into the urine.",
+   "refers_to": "A waste product in blood",
+   "why_used": "It is used to help see how well the kidneys are filtering.",
+   "example": "Creatinine is often listed next to eGFR and urea.",
+   "related": [
+    "egfr",
+    "bun"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Creatinine Test",
+     "url": "https://medlineplus.gov/lab-tests/creatinine-test/"
+    }
+   ],
+   "ne": {
+    "term": "क्रिएटिनिन",
+    "simple": "मांसपेशी प्रयोग हुँदा बन्ने सामान्य फोहोर पदार्थ, जुन मिर्गौलाले छान्छ।"
+   }
+  },
+  {
+   "id": "bun",
+   "term": "Blood urea nitrogen",
+   "aliases": [
+    "bun"
+   ],
+   "category": "renal",
+   "simple": "A measure of a waste product, urea nitrogen, in the blood.",
+   "detail": "Urea nitrogen forms when the body breaks down protein. The kidneys remove it.",
+   "refers_to": "A waste product in blood",
+   "why_used": "It is used to help see how the kidneys are working.",
+   "example": "A kidney panel often lists BUN and creatinine together.",
+   "related": [
+    "urea",
+    "creatinine"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "BUN (Blood Urea Nitrogen)",
+     "url": "https://medlineplus.gov/lab-tests/bun-blood-urea-nitrogen/"
+    }
+   ],
+   "ne": {
+    "term": "ब्लड युरिया नाइट्रोजन",
+    "simple": "प्रोटिन टुक्रिँदा बन्ने र मिर्गौलाले हटाउने फोहोर पदार्थको मापन।"
+   }
+  },
+  {
+   "id": "urea",
+   "term": "Urea",
+   "aliases": [
+    "blood urea",
+    "serum urea"
+   ],
+   "category": "renal",
+   "simple": "A waste product that forms when the body breaks down protein.",
+   "detail": "The kidneys remove it from the blood. Some laboratories report urea, others report urea nitrogen (BUN). The two numbers are not the same.",
+   "refers_to": "A waste product in blood",
+   "why_used": "It is used to help see how the kidneys are working.",
+   "example": "A report in one country may say \"Urea\" and in another \"BUN\".",
+   "related": [
+    "bun",
+    "creatinine"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "BUN (Blood Urea Nitrogen)",
+     "url": "https://medlineplus.gov/lab-tests/bun-blood-urea-nitrogen/"
+    }
+   ],
+   "ne": {
+    "term": "युरिया",
+    "simple": "प्रोटिन टुक्रिँदा बन्ने, मिर्गौलाले हटाउने फोहोर पदार्थ।"
+   }
+  },
+  {
+   "id": "egfr",
+   "term": "Estimated glomerular filtration rate",
+   "aliases": [
+    "egfr",
+    "gfr",
+    "glomerular filtration rate"
+   ],
+   "category": "renal",
+   "simple": "An estimate of how well the kidneys are filtering the blood.",
+   "detail": "It is worked out from a blood test and other information, such as age.",
+   "refers_to": "A calculated kidney measurement",
+   "why_used": "It gives more information about the kidneys than creatinine alone.",
+   "example": "eGFR is often reported in mL/min/1.73m2.",
+   "related": [
+    "creatinine",
+    "chronic-kidney-disease"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Estimated Glomerular Filtration Rate (eGFR) and GFR Tests",
+     "url": "https://medlineplus.gov/lab-tests/glomerular-filtration-rate-gfr-test/"
+    }
+   ],
+   "ne": {
+    "term": "ईजीएफआर",
+    "simple": "मिर्गौलाले रगत कति राम्ररी छान्दैछ भन्ने अनुमान।"
+   }
+  },
+  {
+   "id": "uric-acid",
+   "term": "Uric acid",
+   "aliases": [
+    "serum uric acid"
+   ],
+   "category": "renal",
+   "simple": "A waste product that normally dissolves in the blood and leaves in the urine.",
+   "detail": "It can build up if the body makes too much or the kidneys do not remove enough.",
+   "refers_to": "A waste product in blood",
+   "why_used": "It is measured to help look into gout and kidney stones.",
+   "example": "Uric acid may appear on a kidney or general panel.",
+   "related": [
+    "creatinine"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Uric Acid Test",
+     "url": "https://medlineplus.gov/lab-tests/uric-acid-test/"
+    }
+   ],
+   "ne": {
+    "term": "युरिक एसिड",
+    "simple": "सामान्यतया पिसाबबाट बाहिर जाने फोहोर पदार्थ।"
+   }
+  },
+  {
+   "id": "electrolytes",
+   "term": "Electrolytes",
+   "aliases": [
+    "electrolyte",
+    "electrolyte panel"
+   ],
+   "category": "laboratory",
+   "simple": "Minerals in the body that carry an electrical charge.",
+   "detail": "They include sodium, potassium and chloride. They help control fluids and help nerves and muscles work.",
+   "refers_to": "Minerals in blood and body fluids",
+   "why_used": "They are often measured together as a panel.",
+   "example": "\"Electrolytes\" on a report may cover sodium, potassium and chloride.",
+   "related": [
+    "sodium",
+    "potassium",
+    "chloride"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Electrolyte Panel",
+     "url": "https://medlineplus.gov/lab-tests/electrolyte-panel/"
+    }
+   ],
+   "ne": {
+    "term": "इलेक्ट्रोलाइट",
+    "simple": "शरीरमा विद्युतीय चार्ज बोक्ने खनिजहरू।"
+   }
+  },
+  {
+   "id": "sodium",
+   "term": "Sodium",
+   "aliases": [
+    "serum sodium"
+   ],
+   "category": "laboratory",
+   "simple": "A mineral that helps control the amount of fluid in the body.",
+   "detail": "It also helps nerves and muscles work. Sodium is a type of electrolyte.",
+   "refers_to": "A mineral in the blood",
+   "why_used": "It is part of an electrolyte panel.",
+   "example": "Sodium may be written as \"Na\" on a report.",
+   "related": [
+    "electrolytes",
+    "potassium"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Sodium Blood Test",
+     "url": "https://medlineplus.gov/lab-tests/sodium-blood-test/"
+    }
+   ],
+   "ne": {
+    "term": "सोडियम",
+    "simple": "शरीरमा तरल पदार्थको मात्रा नियन्त्रण गर्न मद्दत गर्ने खनिज।"
+   }
+  },
+  {
+   "id": "potassium",
+   "term": "Potassium",
+   "aliases": [
+    "serum potassium"
+   ],
+   "category": "laboratory",
+   "simple": "A mineral that helps the heart, muscles and nerves work.",
+   "detail": "Potassium is a type of electrolyte.",
+   "refers_to": "A mineral in the blood",
+   "why_used": "It is part of an electrolyte panel.",
+   "example": "Potassium may be written as \"K\" on a report.",
+   "related": [
+    "electrolytes",
+    "sodium"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Potassium Blood Test",
+     "url": "https://medlineplus.gov/lab-tests/potassium-blood-test/"
+    }
+   ],
+   "ne": {
+    "term": "पोटासियम",
+    "simple": "मुटु, मांसपेशी र स्नायुलाई काम गर्न मद्दत गर्ने खनिज।"
+   }
+  },
+  {
+   "id": "chloride",
+   "term": "Chloride",
+   "aliases": [
+    "serum chloride"
+   ],
+   "category": "laboratory",
+   "simple": "A mineral that helps balance fluids and acids in the body.",
+   "detail": "Chloride is a type of electrolyte.",
+   "refers_to": "A mineral in the blood",
+   "why_used": "It is usually read with other electrolytes.",
+   "example": "Chloride may be written as \"Cl\" on a report.",
+   "related": [
+    "electrolytes"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Chloride Blood Test",
+     "url": "https://medlineplus.gov/lab-tests/chloride-blood-test/"
+    }
+   ],
+   "ne": {
+    "term": "क्लोराइड",
+    "simple": "शरीरमा तरल र अम्लको सन्तुलन राख्न मद्दत गर्ने खनिज।"
+   }
+  },
+  {
+   "id": "calcium",
+   "term": "Calcium",
+   "aliases": [
+    "serum calcium"
+   ],
+   "category": "laboratory",
+   "simple": "A mineral the body needs for bones, teeth, nerves, muscles and the heart.",
+   "detail": "A blood calcium test does not show how much calcium is in the bones.",
+   "refers_to": "A mineral in the blood",
+   "why_used": "It is part of many general blood panels.",
+   "example": "Calcium may be written as \"Ca\" on a report.",
+   "related": [
+    "electrolytes",
+    "osteoporosis"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Calcium Blood Test",
+     "url": "https://medlineplus.gov/lab-tests/calcium-blood-test/"
+    }
+   ],
+   "ne": {
+    "term": "क्याल्सियम",
+    "simple": "हाड, दाँत, स्नायु, मांसपेशी र मुटुलाई चाहिने खनिज।"
+   }
+  },
+  {
+   "id": "chronic-kidney-disease",
+   "term": "Chronic kidney disease",
+   "aliases": [
+    "ckd"
+   ],
+   "category": "renal",
+   "simple": "Long-term damage to the kidneys, so they cannot filter blood as they should.",
+   "detail": "\"Chronic\" means it lasts a long time. It often gets worse slowly.",
+   "refers_to": "A kidney condition",
+   "why_used": "A health professional makes this diagnosis using several tests over time.",
+   "example": "\"CKD\" in a record stands for chronic kidney disease.",
+   "related": [
+    "egfr",
+    "creatinine",
+    "dialysis"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Chronic Kidney Disease",
+     "url": "https://medlineplus.gov/chronickidneydisease.html"
+    }
+   ],
+   "ne": {
+    "term": "दीर्घकालीन मिर्गौला रोग",
+    "simple": "मिर्गौलालाई लामो समयदेखि क्षति पुगेर रगत राम्ररी छान्न नसक्ने अवस्था।"
+   }
+  },
+  {
+   "id": "dialysis",
+   "term": "Dialysis",
+   "aliases": [
+    "hemodialysis",
+    "haemodialysis"
+   ],
+   "category": "renal",
+   "simple": "A treatment that cleans the blood when the kidneys no longer work well enough.",
+   "detail": "It takes over some of the work that the kidneys used to do.",
+   "refers_to": "A treatment",
+   "why_used": "It names a specific kind of care for kidney failure.",
+   "example": "\"On dialysis\" means the person is having this treatment.",
+   "related": [
+    "chronic-kidney-disease"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Dialysis",
+     "url": "https://medlineplus.gov/dialysis.html"
+    }
+   ],
+   "ne": {
+    "term": "डायलाइसिस",
+    "simple": "मिर्गौलाले काम गर्न नसक्दा रगत सफा गर्ने उपचार।"
+   }
+  },
+  {
+   "id": "urinary-tract-infection",
+   "term": "Urinary tract infection",
+   "aliases": [
+    "uti",
+    "urinary tract infections"
+   ],
+   "category": "renal",
+   "simple": "An infection in any part of the urinary system.",
+   "detail": "The urinary system includes the kidneys, bladder and the tubes that carry urine.",
+   "refers_to": "An infection",
+   "why_used": "The short form UTI is common in medical records.",
+   "example": "\"Treated for UTI\" means treated for this infection.",
+   "related": [
+    "infection"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Urinary Tract Infections",
+     "url": "https://medlineplus.gov/urinarytractinfections.html"
+    }
+   ],
+   "ne": {
+    "term": "पिसाब नलीको संक्रमण",
+    "simple": "मूत्र प्रणालीको कुनै भागमा हुने संक्रमण।"
+   }
+  },
+  {
+   "id": "stroke",
+   "term": "Cerebrovascular accident",
+   "aliases": [
+    "stroke",
+    "cva"
+   ],
+   "category": "neurological",
+   "simple": "The medical name for a stroke. Blood flow to part of the brain is lost.",
+   "detail": "Brain cells start to die within minutes without oxygen. A stroke is an emergency.",
+   "refers_to": "A brain emergency",
+   "why_used": "\"Cerebro\" means brain and \"vascular\" means blood vessels.",
+   "example": "\"Past CVA\" in a record means the person had a stroke before.",
+   "related": [
+    "blood-clot"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Stroke",
+     "url": "https://medlineplus.gov/stroke.html"
+    }
+   ],
+   "ne": {
+    "term": "मस्तिष्कघात (स्ट्रोक)",
+    "simple": "मस्तिष्कको भागमा रगतको बहाव रोकिने आकस्मिक अवस्था।"
+   }
+  },
+  {
+   "id": "epilepsy",
+   "term": "Epilepsy",
+   "aliases": [],
+   "category": "neurological",
+   "simple": "A brain disorder that causes repeated seizures.",
+   "detail": "Seizures happen when groups of nerve cells send out the wrong signals.",
+   "refers_to": "A brain condition",
+   "why_used": "It is used when seizures happen more than once.",
+   "example": "\"Known epilepsy\" means it has already been diagnosed.",
+   "related": [],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Epilepsy",
+     "url": "https://medlineplus.gov/epilepsy.html"
+    }
+   ],
+   "ne": {
+    "term": "छारेरोग",
+    "simple": "बारम्बार काम्ने/बेहोस हुने दौरा (सिजर) आउने मस्तिष्कको समस्या।"
+   }
+  },
+  {
+   "id": "migraine",
+   "term": "Migraine",
+   "aliases": [
+    "migraines"
+   ],
+   "category": "neurological",
+   "simple": "A type of headache that keeps coming back and can be moderate to severe.",
+   "detail": "The pain is often throbbing and on one side of the head. Nausea can happen too.",
+   "refers_to": "A type of headache",
+   "why_used": "It names a specific kind of headache.",
+   "example": "\"Migraine with aura\" means other signs come before the headache.",
+   "related": [],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Migraine",
+     "url": "https://medlineplus.gov/migraine.html"
+    }
+   ],
+   "ne": {
+    "term": "माइग्रेन",
+    "simple": "बारम्बार हुने, मध्यमदेखि कडा टाउको दुखाइ।"
+   }
+  },
+  {
+   "id": "neuropathy",
+   "term": "Peripheral neuropathy",
+   "aliases": [
+    "neuropathy"
+   ],
+   "category": "neurological",
+   "simple": "Damage to the nerves outside the brain and spinal cord.",
+   "detail": "It can cause numbness, tingling or pain, often in the hands or feet.",
+   "refers_to": "A nerve condition",
+   "why_used": "\"Neuro\" means nerve and \"pathy\" means disease.",
+   "example": "\"Diabetic neuropathy\" means nerve damage linked to diabetes.",
+   "related": [
+    "diabetes"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Peripheral Nerve Disorders",
+     "url": "https://medlineplus.gov/peripheralnervedisorders.html"
+    }
+   ],
+   "ne": {
+    "term": "परिधीय स्नायु क्षति",
+    "simple": "मस्तिष्क र मेरुदण्डबाहिरका स्नायुमा हुने क्षति।"
+   }
+  },
+  {
+   "id": "dementia",
+   "term": "Dementia",
+   "aliases": [],
+   "category": "neurological",
+   "simple": "A loss of mental abilities that is serious enough to affect daily life.",
+   "detail": "It is not a normal part of aging.",
+   "refers_to": "A group of symptoms",
+   "why_used": "It describes changes in memory, language and thinking.",
+   "example": "\"Screening for dementia\" means checking memory and thinking.",
+   "related": [],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Dementia",
+     "url": "https://medlineplus.gov/dementia.html"
+    }
+   ],
+   "ne": {
+    "term": "डिमेन्सिया (स्मृतिभ्रंश)",
+    "simple": "दैनिक जीवनमा असर पर्ने गरी मानसिक क्षमता घट्ने अवस्था।"
+   }
+  },
+  {
+   "id": "osteoporosis",
+   "term": "Osteoporosis",
+   "aliases": [
+    "osteoporotic"
+   ],
+   "category": "musculoskeletal",
+   "simple": "A disease in which bones become weak and more likely to break.",
+   "detail": "It can develop when bone density and bone mass decrease.",
+   "refers_to": "A bone disease",
+   "why_used": "\"Osteo\" means bone and \"porosis\" means having holes.",
+   "example": "A bone density test checks for osteoporosis.",
+   "related": [
+    "calcium",
+    "fracture"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Osteoporosis",
+     "url": "https://medlineplus.gov/osteoporosis.html"
+    }
+   ],
+   "ne": {
+    "term": "अस्थिक्षय (ओस्टियोपोरोसिस)",
+    "simple": "हाड कमजोर भई भाँचिने सम्भावना बढ्ने रोग।"
+   }
+  },
+  {
+   "id": "osteoarthritis",
+   "term": "Osteoarthritis",
+   "aliases": [],
+   "category": "musculoskeletal",
+   "simple": "The most common type of arthritis. It affects the joints.",
+   "detail": "The cushioning at the ends of the bones wears down over time.",
+   "refers_to": "A joint disease",
+   "why_used": "It tells which type of arthritis is meant.",
+   "example": "\"Osteoarthritis of the knee\" means this type of arthritis in the knee.",
+   "related": [
+    "rheumatoid-arthritis"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Osteoarthritis",
+     "url": "https://medlineplus.gov/osteoarthritis.html"
+    }
+   ],
+   "ne": {
+    "term": "ओस्टियोआर्थराइटिस",
+    "simple": "जोर्नीमा हुने सबैभन्दा सामान्य प्रकारको बाथ।"
+   }
+  },
+  {
+   "id": "rheumatoid-arthritis",
+   "term": "Rheumatoid arthritis",
+   "aliases": [],
+   "category": "musculoskeletal",
+   "simple": "A disease that causes pain, swelling and stiffness in the joints because the immune system attacks them.",
+   "detail": "It is an autoimmune disease and is common in the wrists and fingers.",
+   "refers_to": "A joint disease",
+   "why_used": "It tells which type of arthritis is meant.",
+   "example": "A note may say \"rheumatoid arthritis, stable\".",
+   "related": [
+    "autoimmune-disease",
+    "osteoarthritis"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Rheumatoid Arthritis",
+     "url": "https://medlineplus.gov/rheumatoidarthritis.html"
+    }
+   ],
+   "ne": {
+    "term": "रुमाटोइड आर्थराइटिस (बाथरोग)",
+    "simple": "रोग प्रतिरोध प्रणालीले जोर्नीमा आक्रमण गर्दा दुख्ने र सुन्निने रोग।"
+   }
+  },
+  {
+   "id": "fracture",
+   "term": "Fracture",
+   "aliases": [
+    "fractures",
+    "fractured"
+   ],
+   "category": "musculoskeletal",
+   "simple": "A broken bone.",
+   "detail": "A fracture and a broken bone are the same thing.",
+   "refers_to": "A bone injury",
+   "why_used": "It is the medical word for a break in a bone.",
+   "example": "\"No fracture seen\" means no broken bone was seen.",
+   "related": [
+    "osteoporosis"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Fractures",
+     "url": "https://medlineplus.gov/fractures.html"
+    }
+   ],
+   "ne": {
+    "term": "हाड भाँचिनु",
+    "simple": "हाड टुक्रिनु वा चर्किनु।"
+   }
+  },
+  {
+   "id": "inflammation",
+   "term": "Inflammation",
+   "aliases": [
+    "inflamed",
+    "inflammatory"
+   ],
+   "category": "laboratory",
+   "simple": "The body's way of protecting tissues and helping them heal after injury or infection.",
+   "detail": "It can cause swelling, redness, warmth or pain.",
+   "refers_to": "A body response",
+   "why_used": "It explains swelling, pain or changes in some blood tests.",
+   "example": "\"Signs of inflammation\" may mean swelling or redness.",
+   "related": [
+    "crp",
+    "esr"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "C-Reactive Protein (CRP) Test",
+     "url": "https://medlineplus.gov/lab-tests/c-reactive-protein-crp-test/"
+    }
+   ],
+   "ne": {
+    "term": "सुजन",
+    "simple": "चोट वा संक्रमणपछि तन्तुलाई बचाउन र निको पार्न शरीरले गर्ने प्रतिक्रिया।"
+   }
+  },
+  {
+   "id": "infection",
+   "term": "Infection",
+   "aliases": [
+    "infections"
+   ],
+   "category": "laboratory",
+   "simple": "When germs enter the body, multiply and cause problems.",
+   "detail": "Germs include bacteria, viruses, fungi and parasites.",
+   "refers_to": "A body process",
+   "why_used": "It tells that germs are involved.",
+   "example": "\"No sign of infection\" means no evidence of harmful germs was found.",
+   "related": [
+    "inflammation",
+    "sepsis"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Infections",
+     "url": "https://medlineplus.gov/infections.html"
+    }
+   ],
+   "ne": {
+    "term": "संक्रमण",
+    "simple": "कीटाणु शरीरमा पसेर बढ्नु र समस्या पैदा गर्नु।"
+   }
+  },
+  {
+   "id": "edema",
+   "term": "Edema",
+   "aliases": [
+    "oedema"
+   ],
+   "category": "laboratory",
+   "simple": "Swelling caused by fluid in the body's tissues.",
+   "detail": "It often happens in the feet, ankles and legs.",
+   "refers_to": "A physical sign",
+   "why_used": "It is a precise word for swelling from fluid.",
+   "example": "\"Mild ankle edema\" means a little swelling at the ankles.",
+   "related": [
+    "heart-failure"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Edema",
+     "url": "https://medlineplus.gov/edema.html"
+    }
+   ],
+   "ne": {
+    "term": "सुन्निनु (एडिमा)",
+    "simple": "शरीरका तन्तुमा तरल पदार्थ जमेर सुन्निनु।"
+   }
+  },
+  {
+   "id": "benign",
+   "term": "Benign",
+   "aliases": [],
+   "category": "laboratory",
+   "simple": "Not cancer.",
+   "detail": "Benign tumors grow in one place. They cannot spread to other parts of the body.",
+   "refers_to": "A description of a growth",
+   "why_used": "It separates growths that are not cancer from those that are.",
+   "example": "\"Benign cyst\" means a cyst that is not cancer.",
+   "related": [
+    "malignant"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Benign Tumors",
+     "url": "https://medlineplus.gov/benigntumors.html"
+    }
+   ],
+   "ne": {
+    "term": "सौम्य (क्यान्सर नभएको)",
+    "simple": "क्यान्सर होइन भन्ने अर्थ।"
+   }
+  },
+  {
+   "id": "malignant",
+   "term": "Malignant",
+   "aliases": [
+    "malignancy"
+   ],
+   "category": "laboratory",
+   "simple": "Cancer.",
+   "detail": "Malignant growths can spread into nearby tissue or other parts of the body.",
+   "refers_to": "A description of a growth",
+   "why_used": "It separates cancer from growths that are not cancer.",
+   "example": "\"No evidence of malignancy\" means no sign of cancer was found.",
+   "related": [
+    "benign"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Cancer",
+     "url": "https://medlineplus.gov/cancer.html"
+    },
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "Benign Tumors",
+     "url": "https://medlineplus.gov/benigntumors.html"
+    }
+   ],
+   "ne": {
+    "term": "घातक (क्यान्सरयुक्त)",
+    "simple": "क्यान्सर भएको भन्ने अर्थ।"
+   }
+  },
+  {
+   "id": "enzyme",
+   "term": "Enzyme",
+   "aliases": [
+    "enzymes"
+   ],
+   "category": "laboratory",
+   "simple": "A protein that speeds up chemical reactions in the body.",
+   "detail": "Some enzymes are measured in the blood because damaged cells can release them.",
+   "refers_to": "A type of protein",
+   "why_used": "Enzyme levels can give clues about certain organs.",
+   "example": "ALT and AST are enzymes measured in liver tests.",
+   "related": [
+    "alt",
+    "ast",
+    "alp"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "ALT Blood Test",
+     "url": "https://medlineplus.gov/lab-tests/alt-blood-test/"
+    }
+   ],
+   "ne": {
+    "term": "इन्जाइम",
+    "simple": "शरीरमा रासायनिक प्रतिक्रिया छिटो गराउने प्रोटिन।"
+   }
+  },
+  {
+   "id": "reference-range",
+   "term": "Reference range",
+   "aliases": [
+    "reference interval",
+    "normal range",
+    "reference values"
+   ],
+   "category": "laboratory",
+   "simple": "The set of values a laboratory uses for comparison when it reports a result.",
+   "detail": "Laboratories can use different ranges. A result outside the range does not always mean there is a health problem.",
+   "refers_to": "A comparison guide on a lab report",
+   "why_used": "It gives a starting point for reading a result.",
+   "example": "\"13.0 - 17.0\" printed beside a result is its reference range.",
+   "related": [],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "How to Understand Your Lab Results",
+     "url": "https://medlineplus.gov/lab-tests/how-to-understand-your-lab-results/"
+    }
+   ],
+   "ne": {
+    "term": "सन्दर्भ दायरा",
+    "simple": "नतिजा तुलना गर्न प्रयोगशालाले प्रयोग गर्ने मानहरूको दायरा।"
+   }
+  },
+  {
+   "id": "fasting",
+   "term": "Fasting",
+   "aliases": [],
+   "category": "laboratory",
+   "simple": "Not eating or drinking anything except water for several hours before a test.",
+   "detail": "Food and drink can change some results, such as blood sugar.",
+   "refers_to": "Preparation for a test",
+   "why_used": "It helps make some results easier to compare.",
+   "example": "\"Fasting sample\" means the person had not eaten before the test.",
+   "related": [
+    "glucose"
+   ],
+   "sources": [
+    {
+     "name": "MedlinePlus, National Library of Medicine",
+     "title": "How to Understand Your Lab Results",
+     "url": "https://medlineplus.gov/lab-tests/how-to-understand-your-lab-results/"
+    }
+   ],
+   "ne": {
+    "term": "खाली पेट",
+    "simple": "परीक्षणअघि केही घण्टा पानीबाहेक केही नखानु वा नपिउनु।"
+   }
+  }
+ ]
+}
